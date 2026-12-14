@@ -1,0 +1,11 @@
+{
+  "name": "grammantarkka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Grammantarkka – HTML- ja CSS-harjoitustyö",
+  "scripts": {
+    "tarkista": "npm run tarkista:html && npm run tarkista:css",
+    "tarkista:html": "htmlhint \"*.html\"",
+    "tarkista:css": "stylelint \"css/**/*.css\""
+  }
+}

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tietoa sivustosta – Grammantarkka</title>
+  <meta name="description" content="Miten Grammantarkka on tehty, mistä tiedot ovat peräisin ja miten voit antaa palautetta.">
+  <meta name="theme-color" content="#e9edf0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c2329" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/tyyli.css">
+</head>
+<body>
+  <a class="ohituslinkki" href="#sisalto">Siirry sisältöön</a>
+
+  <header class="ylatunniste" id="alku">
+    <div class="kehys ylatunniste-sisus">
+      <a class="logo" href="index.html">
+        <img class="logo-kuva" src="img/logo.svg" alt="" width="40" height="40">
+        <span>Grammantarkka</span>
+      </a>
+      <button class="valikko-nappi" type="button" aria-expanded="false" aria-controls="paavalikko">
+        <span class="valikko-ikoni"></span>
+        Valikko
+      </button>
+      <nav class="paavalikko" id="paavalikko" aria-label="Päävalikko">
+        <ul class="valikko-lista">
+          <li><a class="valikko-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="valikko-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="valikko-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="valikko-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="valikko-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="valikko-linkki" href="tietoa.html" aria-current="page">Tietoa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sisalto">
+    <div class="kehys">
+      <header class="sivun-otsikko">
+        <h1>Tietoa sivustosta</h1>
+        <p class="ingressi">Grammantarkka on tietojenkäsittelyn opiskelijaprojekti. Se kokoaa yhteen, miten elintarvikkeiden etikettejä luetaan, miten tuotteita verrataan proteiinitiheyden mukaan ja miten treeniä jatketaan laihdutuksen aikana.</p>
+      </header>
+
+      <div class="sivupohja">
+        <nav class="sisallys" aria-labelledby="sisallys-otsikko">
+          <p class="sisallys-otsikko" id="sisallys-otsikko">Tällä sivulla</p>
+          <ul class="sisallys-lista">
+            <li><a class="sisallys-linkki" href="#toteutus">Miten sivusto on tehty</a></li>
+            <li><a class="sisallys-linkki" href="#lahteet">Lähteet</a></li>
+            <li><a class="sisallys-linkki" href="#vastuuvapaus">Vastuuvapaus</a></li>
+            <li><a class="sisallys-linkki" href="#palaute">Palaute</a></li>
+          </ul>
+        </nav>
+
+        <div class="sisalto-palsta">
+          <section class="osio" id="toteutus">
+            <h2>Miten sivusto on tehty</h2>
+            <p>Sivusto on tehty pelkällä HTML:llä ja CSS:llä. JavaScriptiä ei ole, joten kaikki toiminnot perustuvat HTML-elementteihin ja CSS-valitsimiin.</p>
+            <ul>
+              <li><strong>Mobiilivalikko</strong> avataan painikkeella. Skripti <code>js/valikko.js</code> vaihtaa valikon <code>auki</code>-luokkaa ja painikkeen <code>aria-expanded</code>-tilaa, tyylit hoitavat näkymisen.</li>
+              <li><strong>Kuvagalleria</strong> sivulla Tuotteet käyttää <code>srcset</code>- ja <code>sizes</code>-määrittelyjä: selain lataa kuvasta sen koon, joka riittää paikkaan. Kapealla näytöllä kortit selataan <code>scroll-snap</code>-vierityksellä.</li>
+              <li><strong>Tuotesuodatin</strong> käyttää piilotettuja valintanappeja, <code>:checked</code>-valitsinta ja <code>~</code>-yhdistäjää.</li>
+              <li><strong>Proteiinitiheys</strong> näytetään <code>meter</code>-elementillä. Selain valitsee palkin värin <code>low</code>-, <code>high</code>- ja <code>optimum</code>-arvoista.</li>
+              <li><strong>Kaaviot</strong> on piirretty CSS:llä: donitsi <code>conic-gradient</code>-liukuvärillä, vajepalkki kahdella taustakerroksella ja progressiokaavio CSS Gridillä.</li>
+              <li><strong>Tähtitarra</strong> on leikattu muotoonsa <code>clip-path</code>-ominaisuudella, ja se lyödään etikettiin <code>@keyframes</code>-animaatiolla.</li>
+              <li><strong>Tuotetaulukon rivit</strong> muuttuvat kapealla näytöllä korteiksi. Sarakkeen nimi haetaan <code>attr()</code>-funktiolla <code>data-otsikko</code>-määritteestä.</li>
+              <li><strong>Tumma teema</strong> vaihtuu käyttöjärjestelmän asetuksen mukaan. Värit ovat CSS-muuttujissa, joten teema vaihtaa vain muuttujien arvot.</li>
+              <li><strong>Saavutettavuus:</strong> ohituslinkki, näkyvä näppäimistöfokus ja vähemmän liikettä, jos käyttäjä on pyytänyt sitä laitteen asetuksista.</li>
+              <li><strong>Tulostus:</strong> reseptit tulostuvat ilman valikkoja ja taustavärejä.</li>
+            </ul>
+            <p>HTML ja CSS on tarkistettu Visual Studio Coden HTMLHint- ja Stylelint-laajennuksilla.</p>
+          </section>
+
+          <section class="osio" id="lahteet">
+            <h2>Lähteet</h2>
+            <ol class="lahteet">
+              <li class="lahde">Valtion ravitsemusneuvottelukunta. 2024. Kestävää terveyttä ruoasta – kansalliset ravitsemussuositukset 2024. Ruokavirasto. <a href="https://www.ruokavirasto.fi/globalassets/teemat/terveytta-edistava-ruokavalio/ravitsemus--ja-ruokasuositukset/kestavaa-terveytta-ruoasta---kansalliset-ravitsemussuositukset-2024-.pdf">Avaa suositukset (PDF)</a></li>
+              <li class="lahde">Euroopan parlamentin ja neuvoston asetus (EY) N:o 1924/2006 elintarvikkeita koskevista ravitsemus- ja terveysväitteistä. <a href="https://eur-lex.europa.eu/eli/reg/2006/1924/oj">Avaa asetus EUR-Lexissä</a></li>
+              <li class="lahde">Terveyden ja hyvinvoinnin laitos. Fineli – elintarvikkeiden koostumustietopankki. <a href="https://fineli.fi/">fineli.fi</a></li>
+              <li class="lahde">Morton, R. W. ym. 2018. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine 52 (6), 376–384. <a href="https://doi.org/10.1136/bjsports-2017-097608">doi.org/10.1136/bjsports-2017-097608</a></li>
+              <li class="lahde">Helms, E. R., Aragon, A. A. &amp; Fitschen, P. J. 2014. Evidence-based recommendations for natural bodybuilding contest preparation: nutrition and supplementation. Journal of the International Society of Sports Nutrition 11, 20. <a href="https://doi.org/10.1186/1550-2783-11-20">doi.org/10.1186/1550-2783-11-20</a></li>
+              <li class="lahde">Ruokavirasto. Öljysiementen kartoitus- ja valvontahanke. Loppuraportti. <a href="https://www.ruokavirasto.fi/globalassets/yritykset/elintarvikeala/toiminnan-aloittaminen/valvonta/tutkimukset-ja-projektit/oljysiemenet/oljysiementen-kartoitus-ja-valvontahanke---loppuraportti1.pdf">Avaa raportti (PDF)</a></li>
+            </ol>
+            <p>Tuotesivun ravintoarvot on koottu kauppojen tuotepakkauksista syksyllä 2026. Merkillä ≈ merkityt arvot ovat tyypillisiä arvoja. Lähteet on tarkistettu 6.12.2026.</p>
+          </section>
+
+          <section class="osio" id="vastuuvapaus">
+            <h2>Vastuuvapaus</h2>
+            <p>Sivuston sisältö on yleistä tietoa terveille aikuisille. Se ei korvaa lääkärin, ravitsemusterapeutin tai valmentajan neuvoja. Jos sinulla on sairaus tai olet raskaana, kysy ammattilaiselta ennen kuin muutat ruokavaliotasi tai aloitat treenin.</p>
+            <p>Tuotteiden koostumus ja pakkausmerkinnät muuttuvat. Tarkista aina oman pakkauksesi ravintoarvot.</p>
+            <p>Sivuston fontit Anton ja Fira Sans ladataan Google Fontsista, ja molemmat on julkaistu SIL Open Font License -lisenssillä. Kuvakkeet ja reseptikuvat on piirretty tätä sivustoa varten SVG-muodossa.</p>
+          </section>
+
+          <section class="osio" id="palaute">
+            <h2>Palaute</h2>
+            <p>Löysitkö virheen tai haluaisitko lisää jostain aiheesta? Kerro lomakkeella.</p>
+            <form class="lomake" action="kiitos.html" method="get">
+              <p class="lomake-huom">Tämä on harjoituslomake. Lähetä-painike avaa kiitossivun, mutta tietoja ei lähetetä eikä tallenneta minnekään.</p>
+
+              <div class="kentta">
+                <label class="kentta-nimi" for="nimi">Nimi</label>
+                <input class="syote" type="text" id="nimi" name="nimi" autocomplete="given-name" placeholder="Etunimi riittää">
+              </div>
+
+              <div class="kentta">
+                <label class="kentta-nimi" for="sahkoposti">Sähköposti</label>
+                <p class="kentta-ohje" id="sahkoposti-ohje">Vapaaehtoinen. Täytä, jos haluat vastauksen.</p>
+                <input class="syote" type="email" id="sahkoposti" name="sahkoposti" autocomplete="email" placeholder="nimi@esimerkki.fi" aria-describedby="sahkoposti-ohje">
+                <p class="virheohje">Tarkista sähköpostiosoite. Siitä puuttuu @-merkki tai osoite on kesken.</p>
+              </div>
+
+              <div class="kentta">
+                <label class="kentta-nimi" for="aihe">Mitä palautteesi koskee?</label>
+                <select class="syote" id="aihe" name="aihe">
+                  <optgroup label="Sivut">
+                    <option value="ravinto">Ravinto</option>
+                    <option value="tuotteet">Tuotteet</option>
+                    <option value="treeni">Treeni</option>
+                    <option value="reseptit">Reseptit</option>
+                  </optgroup>
+                  <optgroup label="Muu">
+                    <option value="virhe">Löysin virheen</option>
+                    <option value="toive">Toive uudesta aiheesta</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <fieldset class="ryhma">
+                <legend class="ryhma-otsikko">Kuinka hyödyllinen sivusto oli?</legend>
+                <div class="arvio">
+                  <input class="piilotettu arvio-valinta" type="radio" name="arvio" id="arvio-1" value="1">
+                  <label class="arvio-nappi" for="arvio-1">1</label>
+                  <input class="piilotettu arvio-valinta" type="radio" name="arvio" id="arvio-2" value="2">
+                  <label class="arvio-nappi" for="arvio-2">2</label>
+                  <input class="piilotettu arvio-valinta" type="radio" name="arvio" id="arvio-3" value="3">
+                  <label class="arvio-nappi" for="arvio-3">3</label>
+                  <input class="piilotettu arvio-valinta" type="radio" name="arvio" id="arvio-4" value="4">
+                  <label class="arvio-nappi" for="arvio-4">4</label>
+                  <input class="piilotettu arvio-valinta" type="radio" name="arvio" id="arvio-5" value="5">
+                  <label class="arvio-nappi" for="arvio-5">5</label>
+                </div>
+                <p class="kentta-ohje">1 = ei lainkaan hyödyllinen, 5 = erittäin hyödyllinen</p>
+              </fieldset>
+
+              <div class="kentta">
+                <label class="kentta-nimi" for="suosittelu">Kuinka todennäköisesti suosittelisit sivustoa kaverille?</label>
+                <input class="liukusaadin" type="range" id="suosittelu" name="suosittelu" min="0" max="10" step="1" value="5" list="suosittelu-merkit">
+                <datalist id="suosittelu-merkit">
+                  <option value="0" label="0"></option>
+                  <option value="5" label="5"></option>
+                  <option value="10" label="10"></option>
+                </datalist>
+                <p class="asteikko-selitteet" aria-hidden="true"><span>0 en lainkaan</span><span>10 varmasti</span></p>
+              </div>
+
+              <fieldset class="ryhma">
+                <legend class="ryhma-otsikko">Mistä haluaisit lisää? Valitse kaikki sopivat.</legend>
+                <div class="valinnat">
+                  <label class="valinta"><input class="valintaruutu" type="checkbox" name="lisaa" value="reseptit"> Lisää reseptejä</label>
+                  <label class="valinta"><input class="valintaruutu" type="checkbox" name="lisaa" value="tuotteet"> Lisää tuotteita vertailuun</label>
+                  <label class="valinta"><input class="valintaruutu" type="checkbox" name="lisaa" value="treeniohjelma"> Valmis treeniohjelma</label>
+                  <label class="valinta"><input class="valintaruutu" type="checkbox" name="lisaa" value="kasvisproteiinit"> Kasvisproteiinit</label>
+                </div>
+              </fieldset>
+
+              <div class="kentta">
+                <label class="kentta-nimi" for="viesti">Viesti</label>
+                <textarea class="syote" id="viesti" name="viesti" rows="5" required minlength="10" placeholder="Kirjoita vähintään 10 merkkiä"></textarea>
+                <p class="virheohje">Viesti on liian lyhyt. Kirjoita vähintään 10 merkkiä.</p>
+              </div>
+
+              <div class="lomake-napit">
+                <button class="nappi nappi-paa" type="submit">Lähetä palaute</button>
+                <button class="nappi nappi-toissijainen" type="reset">Tyhjennä lomake</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="alatunniste">
+    <div class="kehys alatunniste-sisus">
+      <div>
+        <p class="alatunniste-logo">Grammantarkka</p>
+        <p class="alatunniste-teksti">Opiskelijaprojekti etikettien lukemisesta, proteiinista ja järkevästä treenistä.</p>
+      </div>
+      <nav aria-label="Alatunnisteen valikko">
+        <ul class="alatunniste-lista">
+          <li><a class="alatunniste-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="alatunniste-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="alatunniste-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="alatunniste-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="alatunniste-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html">Tietoa</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html#palaute">Anna palautetta</a></li>
+        </ul>
+      </nav>
+      <p class="alatunniste-teksti">Sivuston tiedot ovat yleisiä ohjeita terveille aikuisille. Ne eivät korvaa lääkärin, ravitsemusterapeutin tai valmentajan neuvoja.</p>
+    </div>
+    <div class="kehys alatunniste-pohja">
+      <p class="alatunniste-pieni">© 2026 Vitalii Palikhov, Laurea-ammattikorkeakoulu</p>
+      <a class="alatunniste-linkki" href="#alku">Takaisin ylös</a>
+    </div>
+  </footer>
+  <script src="js/valikko.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Grammantarkka</title>
+  <rect width="64" height="64" rx="12" fill="#ffe500"/>
+  <rect x="15" y="13" width="34" height="6" rx="2" fill="#000"/>
+  <rect x="29" y="18" width="6" height="8" fill="#000"/>
+  <rect x="10" y="26" width="44" height="26" rx="6" fill="#fff" stroke="#000" stroke-width="4"/>
+  <rect x="18" y="32" width="28" height="13" rx="2" fill="#000"/>
+  <rect x="22" y="37" width="12" height="3" rx="1.5" fill="#ffe500"/>
+  <circle cx="39.5" cy="38.5" r="2" fill="#ffe500"/>
+</svg>

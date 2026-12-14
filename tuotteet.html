@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuotteet – Grammantarkka</title>
+  <meta name="description" content="25 elintarviketta proteiinitiheyden mukaan: montako grammaa proteiinia saat kilokaloria kohden. Mukana suodatin ja ostoslista.">
+  <meta name="theme-color" content="#e9edf0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c2329" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/tyyli.css">
+</head>
+<body>
+  <a class="ohituslinkki" href="#sisalto">Siirry sisältöön</a>
+
+  <header class="ylatunniste" id="alku">
+    <div class="kehys ylatunniste-sisus">
+      <a class="logo" href="index.html">
+        <img class="logo-kuva" src="img/logo.svg" alt="" width="40" height="40">
+        <span>Grammantarkka</span>
+      </a>
+      <button class="valikko-nappi" type="button" aria-expanded="false" aria-controls="paavalikko">
+        <span class="valikko-ikoni"></span>
+        Valikko
+      </button>
+      <nav class="paavalikko" id="paavalikko" aria-label="Päävalikko">
+        <ul class="valikko-lista">
+          <li><a class="valikko-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="valikko-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="valikko-linkki" href="tuotteet.html" aria-current="page">Tuotteet</a></li>
+          <li><a class="valikko-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="valikko-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="valikko-linkki" href="tietoa.html">Tietoa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sisalto">
+    <div class="kehys">
+      <header class="sivun-otsikko">
+        <h1>Tuotteet proteiinitiheyden mukaan</h1>
+        <p class="ingressi">Proteiinitiheys kertoo, montako grammaa proteiinia saat jokaista kilokaloria kohden. Kun päivän tavoite on 180 g proteiinia 2&nbsp;000 kilokalorista, keskiarvoksi tarvitaan 0,09 g/kcal.</p>
+        <dl class="avainluvut">
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Päivän tavoite</dt>
+            <dd class="avainluku-arvo">0,09 g/kcal</dd>
+          </div>
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Vertailussa</dt>
+            <dd class="avainluku-arvo">25 tuotetta</dd>
+          </div>
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Arvot</dt>
+            <dd class="avainluku-arvo">100 g kohden</dd>
+          </div>
+        </dl>
+      </header>
+
+      <section class="osio" id="galleria">
+        <h2>Etiketit kaupan hyllyltä</h2>
+        <p>Kymmenen pakkausta, kaikki kuvattu itse. Proteiinitiheys on laskettu suoraan taulukon luvuista: proteiinigrammat jaettuna kilokaloreilla. Järjestys on paras ensin. Raja kulkee päivän tavoitteessa 0,09&nbsp;g/kcal.</p>
+        <p class="galleria-vihje">Selaa kortteja sivusuunnassa.</p>
+
+        <div class="galleria">
+        <figure class="etikettikortti etikettikortti--yli">
+          <a class="etiketti-linkki" href="img/kuvat/tonnikala-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/tonnikala-800.jpg"
+                   srcset="img/kuvat/tonnikala-400.jpg 400w,
+                           img/kuvat/tonnikala-800.jpg 800w,
+                           img/kuvat/tonnikala-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Tonnikalapurkin ravintosisältötaulukko, jossa energia on 110 kilokaloria ja proteiinia 26 grammaa sadassa grammassa.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Tonnikala vedessä</b>
+            <span class="etiketti-tiheys">0,24 g/kcal</span>
+            <span class="etiketti-merkki">Yli tavoitteen</span>
+            <span class="etiketti-luvut">110 kcal ja 26 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Vertailun paras. Lähes pelkkää proteiinia ja vettä.</span>
+          </figcaption>
+        </figure>
+        <figure class="etikettikortti etikettikortti--yli">
+          <a class="etiketti-linkki" href="img/kuvat/jogurtti-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/jogurtti-800.jpg"
+                   srcset="img/kuvat/jogurtti-400.jpg 400w,
+                           img/kuvat/jogurtti-800.jpg 800w,
+                           img/kuvat/jogurtti-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Jogurttipurkin ravintosisältötaulukko, jossa energia on 65 kilokaloria ja proteiinia 13 grammaa sadassa grammassa.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Kreikkalainen jogurtti 0 %</b>
+            <span class="etiketti-tiheys">0,20 g/kcal</span>
+            <span class="etiketti-merkki">Yli tavoitteen</span>
+            <span class="etiketti-luvut">65 kcal ja 13 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Rasva on poistettu, joten energiaa on vähän ja proteiini jää.</span>
+          </figcaption>
+        </figure>
+        <figure class="etikettikortti etikettikortti--yli">
+          <a class="etiketti-linkki" href="img/kuvat/kadett-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/kadett-800.jpg"
+                   srcset="img/kuvat/kadett-400.jpg 400w,
+                           img/kuvat/kadett-800.jpg 800w,
+                           img/kuvat/kadett-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Juustopakkauksen ravintosisältötaulukko, jossa energia on 186 kilokaloria ja proteiinia 34 grammaa sadassa grammassa.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Juusto 5 %</b>
+            <span class="etiketti-tiheys">0,18 g/kcal</span>
+            <span class="etiketti-merkki">Yli tavoitteen</span>
+            <span class="etiketti-luvut">186 kcal ja 34 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Kevytjuusto yltää samaan kuin skyr, vaikka energiaa on kolminkertaisesti.</span>
+          </figcaption>
+        </figure>
+        <figure class="etikettikortti etikettikortti--yli">
+          <a class="etiketti-linkki" href="img/kuvat/skyr-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/skyr-800.jpg"
+                   srcset="img/kuvat/skyr-400.jpg 400w,
+                           img/kuvat/skyr-800.jpg 800w,
+                           img/kuvat/skyr-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Skyr-purkin etupuoli, jossa lukee suurella 55 grammaa proteiinia.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Skyr</b>
+            <span class="etiketti-tiheys">0,18 g/kcal</span>
+            <span class="etiketti-merkki">Yli tavoitteen</span>
+            <span class="etiketti-luvut">62 kcal ja 11 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Etupuolen lupaus "55 g proteiinia" koskee koko 500 gramman purkkia, ei annosta.</span>
+          </figcaption>
+        </figure>
+        <figure class="etikettikortti etikettikortti--yli">
+          <a class="etiketti-linkki" href="img/kuvat/jauheliha-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/jauheliha-800.jpg"
+                   srcset="img/kuvat/jauheliha-400.jpg 400w,
+                           img/kuvat/jauheliha-800.jpg 800w,
+                           img/kuvat/jauheliha-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Jauhelihapakkauksen ravintosisältötaulukko, jossa energia on 147 kilokaloria ja proteiinia 21 grammaa sadassa grammassa.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Naudan jauheliha 7 %</b>
+            <span class="etiketti-tiheys">0,14 g/kcal</span>
+            <span class="etiketti-merkki">Yli tavoitteen</span>
+            <span class="etiketti-luvut">147 kcal ja 21 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Pakkauksen merkintä "runsasproteiininen" pitää tässä paikkansa.</span>
+          </figcaption>
+        </figure>
+        <figure class="etikettikortti etikettikortti--alle">
+          <a class="etiketti-linkki" href="img/kuvat/maapahkinavoi-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/maapahkinavoi-800.jpg"
+                   srcset="img/kuvat/maapahkinavoi-400.jpg 400w,
+                           img/kuvat/maapahkinavoi-800.jpg 800w,
+                           img/kuvat/maapahkinavoi-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Maapähkinävoipurkin ravintosisältötaulukko, jossa energia on 607 kilokaloria ja proteiinia 30 grammaa sadassa grammassa.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Maapähkinävoi</b>
+            <span class="etiketti-tiheys">0,049 g/kcal</span>
+            <span class="etiketti-merkki">Alle tavoitteen</span>
+            <span class="etiketti-luvut">607 kcal ja 30 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Proteiinia on paljon, mutta rasvan energia vie tiheyden alas.</span>
+          </figcaption>
+        </figure>
+        <figure class="etikettikortti etikettikortti--alle">
+          <a class="etiketti-linkki" href="img/kuvat/muffinssi-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/muffinssi-800.jpg"
+                   srcset="img/kuvat/muffinssi-400.jpg 400w,
+                           img/kuvat/muffinssi-800.jpg 800w,
+                           img/kuvat/muffinssi-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Proteiinimuffinssin ravintosisältötaulukko, jossa energia on 382 kilokaloria ja proteiinia 13 grammaa sadassa grammassa.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Proteiinimuffinssi</b>
+            <span class="etiketti-tiheys">0,034 g/kcal</span>
+            <span class="etiketti-merkki">Alle tavoitteen</span>
+            <span class="etiketti-luvut">382 kcal ja 13 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Tuotteen nimessä lukee proteiini, mutta tiheys on samaa luokkaa kuin vaaleassa leivässä.</span>
+          </figcaption>
+        </figure>
+        <figure class="etikettikortti etikettikortti--alle">
+          <a class="etiketti-linkki" href="img/kuvat/leipa-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/leipa-800.jpg"
+                   srcset="img/kuvat/leipa-400.jpg 400w,
+                           img/kuvat/leipa-800.jpg 800w,
+                           img/kuvat/leipa-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Leipäpakkauksen ainesosaluettelo ja ravintosisältö, jossa sokeri on kolmantena ainesosana.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Tunnbröd</b>
+            <span class="etiketti-tiheys">0,031 g/kcal</span>
+            <span class="etiketti-merkki">Alle tavoitteen</span>
+            <span class="etiketti-luvut">271 kcal ja 8,3 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Ainesosaluettelo: vehnäjauho, vesi, sokeri. Sokeri on kolmantena eli sitä on paljon.</span>
+          </figcaption>
+        </figure>
+        <figure class="etikettikortti etikettikortti--alle">
+          <a class="etiketti-linkki" href="img/kuvat/kvinoa-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/kvinoa-800.jpg"
+                   srcset="img/kuvat/kvinoa-400.jpg 400w,
+                           img/kuvat/kvinoa-800.jpg 800w,
+                           img/kuvat/kvinoa-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Kvinoapakkauksen etupuoli, jossa on merkintä quinoa is a source of protein.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Kvinoa</b>
+            <span class="etiketti-tiheys">0,029 g/kcal</span>
+            <span class="etiketti-merkki">Alle tavoitteen</span>
+            <span class="etiketti-luvut">420 kcal ja 12 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Pakkauksessa lukee "source of protein", mutta tiheys jää leivän tasolle.</span>
+          </figcaption>
+        </figure>
+        <figure class="etikettikortti etikettikortti--alle">
+          <a class="etiketti-linkki" href="img/kuvat/perunamuusi-1600.jpg">
+            <img class="etikettikuva"
+                   src="img/kuvat/perunamuusi-800.jpg"
+                   srcset="img/kuvat/perunamuusi-400.jpg 400w,
+                           img/kuvat/perunamuusi-800.jpg 800w,
+                           img/kuvat/perunamuusi-1600.jpg 1600w"
+                   sizes="(min-width: 56em) 15rem, (min-width: 40em) 40vw, 72vw"
+                   width="1659" height="2212" loading="lazy" decoding="async"
+                   alt="Perunamuusipakkauksen ravintosisältötaulukko, jossa energia on 103 kilokaloria ja proteiinia 1,6 grammaa sadassa grammassa.">
+          </a>
+          <figcaption class="etiketti-teksti">
+            <b class="etiketti-nimi">Perunamuusi</b>
+            <span class="etiketti-tiheys">0,016 g/kcal</span>
+            <span class="etiketti-merkki">Alle tavoitteen</span>
+            <span class="etiketti-luvut">103 kcal ja 1,6 g proteiinia / 100 g</span>
+            <span class="etiketti-lisa">Lisäke, ei proteiinin lähde. Hyvä tietää, kun lautasta kootaan.</span>
+          </figcaption>
+        </figure>
+        </div>
+
+        <p class="galleria-huomio">Viisi ensimmäistä yltää päivän tavoitteeseen, viisi viimeistä ei. Huomaa, että pakkauksen etupuolen lupaus ei kerro tiheyttä: kvinoan kyljessä lukee "source of protein" ja proteiinimuffinssin nimessä lukee proteiini, mutta molemmat jäävät vaalean leivän tasolle.</p>
+      </section>
+
+      <section class="osio" id="vertailu">
+        <h2>Vertailutaulukko</h2>
+        <p>Palkki näyttää proteiinitiheyden ja väri sen, miten tuote suhteutuu päivän keskiarvoon. Rajaa taulukkoa ryhmän mukaan painikkeilla.</p>
+        <dl class="selite">
+          <div class="selite-rivi vari-sininen">
+            <dt class="selite-nimi">Sininen</dt>
+            <dd class="selite-arvo">vähintään 0,09: nostaa päivän proteiinia</dd>
+          </div>
+          <div class="selite-rivi vari-keltainen">
+            <dt class="selite-nimi">Keltainen</dt>
+            <dd class="selite-arvo">0,05–0,09: lähellä päivän keskiarvoa</dd>
+          </div>
+          <div class="selite-rivi vari-harmaa">
+            <dt class="selite-nimi">Harmaa</dt>
+            <dd class="selite-arvo">alle 0,05: energian, kuidun tai rasvan lähde</dd>
+          </div>
+        </dl>
+        <p>Harmaa ei tarkoita huonoa ruokaa. Hiilihydraatti- ja rasvalähteiden kuuluukin olla matalalla: niistä saat energiaa, kuitua ja välttämättömiä rasvahappoja.</p>
+
+        <div class="suodatin-alue">
+          <input class="piilotettu" type="radio" name="ryhma" id="ryhma-kaikki" checked>
+          <input class="piilotettu" type="radio" name="ryhma" id="ryhma-proteiini">
+          <input class="piilotettu" type="radio" name="ryhma" id="ryhma-hiilihydraatti">
+          <input class="piilotettu" type="radio" name="ryhma" id="ryhma-rasva">
+
+          <div class="suodatin">
+            <p class="suodatin-otsikko">Näytä:</p>
+            <label class="suodatin-nappi nappi-kaikki" for="ryhma-kaikki">Kaikki</label>
+            <label class="suodatin-nappi nappi-proteiini" for="ryhma-proteiini">Proteiininlähteet</label>
+            <label class="suodatin-nappi nappi-hiilihydraatti" for="ryhma-hiilihydraatti">Hiilihydraatit</label>
+            <label class="suodatin-nappi nappi-rasva" for="ryhma-rasva">Rasvat</label>
+          </div>
+
+          <div class="taulukko-kehys">
+            <table class="taulukko korttitaulukko">
+              <caption class="taulukko-otsikko">Elintarvikkeet 100 grammaa kohden, proteiinitihein ensin</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Tuote</th>
+                  <th class="luku" scope="col">Energia, kcal</th>
+                  <th class="luku" scope="col">Proteiini, g</th>
+                  <th class="luku" scope="col">Rasva, g</th>
+                  <th scope="col">Proteiinia / kcal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Tonnikala vedessä <span class="tuote-tarkenne">valutettu</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">110</td>
+                  <td class="luku" data-otsikko="Proteiini, g">26</td>
+                  <td class="luku" data-otsikko="Rasva, g">0,2</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.236">0,236</meter><span class="tiheys-luku" aria-hidden="true">0,236</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Kananmunanvalkuainen <span class="tuote-tarkenne">pullotettu</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">45</td>
+                  <td class="luku" data-otsikko="Proteiini, g">10,5</td>
+                  <td class="luku" data-otsikko="Rasva, g">0</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.233">0,233</meter><span class="tiheys-luku" aria-hidden="true">0,233</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Broilerin rintafilee <span class="likimaarainen">≈</span> <span class="tuote-tarkenne">raaka</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">105</td>
+                  <td class="luku" data-otsikko="Proteiini, g">23</td>
+                  <td class="luku" data-otsikko="Rasva, g">1,5</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.219">0,219</meter><span class="tiheys-luku" aria-hidden="true">0,219</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Kreikkalainen jogurtti 0&nbsp;% <span class="tuote-tarkenne">proteiinilisätty</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">65</td>
+                  <td class="luku" data-otsikko="Proteiini, g">13</td>
+                  <td class="luku" data-otsikko="Rasva, g">0</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.2">0,200</meter><span class="tiheys-luku" aria-hidden="true">0,200</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Heraproteiinijauhe <span class="tuote-tarkenne">80 % proteiinia</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">385</td>
+                  <td class="luku" data-otsikko="Proteiini, g">74</td>
+                  <td class="luku" data-otsikko="Rasva, g">7,4</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.192">0,192</meter><span class="tiheys-luku" aria-hidden="true">0,192</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Kevytjuusto 5&nbsp;%</th>
+                  <td class="luku" data-otsikko="Energia, kcal">186</td>
+                  <td class="luku" data-otsikko="Proteiini, g">34</td>
+                  <td class="luku" data-otsikko="Rasva, g">5</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.183">0,183</meter><span class="tiheys-luku" aria-hidden="true">0,183</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Maitorahka <span class="likimaarainen">≈</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">61</td>
+                  <td class="luku" data-otsikko="Proteiini, g">11</td>
+                  <td class="luku" data-otsikko="Rasva, g">0,2</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.18">0,180</meter><span class="tiheys-luku" aria-hidden="true">0,180</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Skyr <span class="tuote-tarkenne">maustamaton</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">62</td>
+                  <td class="luku" data-otsikko="Proteiini, g">11</td>
+                  <td class="luku" data-otsikko="Rasva, g">0,2</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.177">0,177</meter><span class="tiheys-luku" aria-hidden="true">0,177</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Proteiinijuoma <span class="tuote-tarkenne">maitopohjainen, 100 ml</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">60</td>
+                  <td class="luku" data-otsikko="Proteiini, g">9,1</td>
+                  <td class="luku" data-otsikko="Rasva, g">0,6</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.152">0,152</meter><span class="tiheys-luku" aria-hidden="true">0,152</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Naudan jauheliha 7&nbsp;% <span class="tuote-tarkenne">raaka</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">147</td>
+                  <td class="luku" data-otsikko="Proteiini, g">21</td>
+                  <td class="luku" data-otsikko="Rasva, g">7</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.143">0,143</meter><span class="tiheys-luku" aria-hidden="true">0,143</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Proteiinivanukas</th>
+                  <td class="luku" data-otsikko="Energia, kcal">76</td>
+                  <td class="luku" data-otsikko="Proteiini, g">10</td>
+                  <td class="luku" data-otsikko="Rasva, g">1,5</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.132">0,132</meter><span class="tiheys-luku" aria-hidden="true">0,132</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Rasvaton maito <span class="likimaarainen">≈</span> <span class="tuote-tarkenne">100 ml</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">34</td>
+                  <td class="luku" data-otsikko="Proteiini, g">3,5</td>
+                  <td class="luku" data-otsikko="Rasva, g">0,1</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.103">0,103</meter><span class="tiheys-luku" aria-hidden="true">0,103</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Kananmuna <span class="likimaarainen">≈</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">143</td>
+                  <td class="luku" data-otsikko="Proteiini, g">12,6</td>
+                  <td class="luku" data-otsikko="Rasva, g">9,9</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.088">0,088</meter><span class="tiheys-luku" aria-hidden="true">0,088</span></span></td>
+                </tr>
+                <tr class="rivi-proteiini">
+                  <th class="solu-koko" scope="row">Lohifilee <span class="tuote-tarkenne">raaka</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">230</td>
+                  <td class="luku" data-otsikko="Proteiini, g">20,1</td>
+                  <td class="luku" data-otsikko="Rasva, g">17</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.087">0,087</meter><span class="tiheys-luku" aria-hidden="true">0,087</span></span></td>
+                </tr>
+                <tr class="rivi-hiilihydraatti">
+                  <th class="solu-koko" scope="row">Kidneypapu <span class="tuote-tarkenne">valutettu</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">101</td>
+                  <td class="luku" data-otsikko="Proteiini, g">7,7</td>
+                  <td class="luku" data-otsikko="Rasva, g">0,5</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.076">0,076</meter><span class="tiheys-luku" aria-hidden="true">0,076</span></span></td>
+                </tr>
+                <tr class="rivi-hiilihydraatti">
+                  <th class="solu-koko" scope="row">Musta papu <span class="tuote-tarkenne">valutettu</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">103</td>
+                  <td class="luku" data-otsikko="Proteiini, g">7,4</td>
+                  <td class="luku" data-otsikko="Rasva, g">1,2</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.072">0,072</meter><span class="tiheys-luku" aria-hidden="true">0,072</span></span></td>
+                </tr>
+                <tr class="rivi-rasva">
+                  <th class="solu-koko" scope="row">Pellavansiemenrouhe</th>
+                  <td class="luku" data-otsikko="Energia, kcal">485</td>
+                  <td class="luku" data-otsikko="Proteiini, g">25</td>
+                  <td class="luku" data-otsikko="Rasva, g">29</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.052">0,052</meter><span class="tiheys-luku" aria-hidden="true">0,052</span></span></td>
+                </tr>
+                <tr class="rivi-rasva">
+                  <th class="solu-koko" scope="row">Maapähkinävoi 100&nbsp;%</th>
+                  <td class="luku" data-otsikko="Energia, kcal">607</td>
+                  <td class="luku" data-otsikko="Proteiini, g">30</td>
+                  <td class="luku" data-otsikko="Rasva, g">47</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.049">0,049</meter><span class="tiheys-luku" aria-hidden="true">0,049</span></span></td>
+                </tr>
+                <tr class="rivi-hiilihydraatti">
+                  <th class="solu-koko" scope="row">Täysjyväpasta <span class="tuote-tarkenne">kuiva</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">344</td>
+                  <td class="luku" data-otsikko="Proteiini, g">14,7</td>
+                  <td class="luku" data-otsikko="Rasva, g">2,9</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.043">0,043</meter><span class="tiheys-luku" aria-hidden="true">0,043</span></span></td>
+                </tr>
+                <tr class="rivi-hiilihydraatti">
+                  <th class="solu-koko" scope="row">Kvinoa <span class="tuote-tarkenne">kuiva</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">360</td>
+                  <td class="luku" data-otsikko="Proteiini, g">13</td>
+                  <td class="luku" data-otsikko="Rasva, g">6,6</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.036">0,036</meter><span class="tiheys-luku" aria-hidden="true">0,036</span></span></td>
+                </tr>
+                <tr class="rivi-hiilihydraatti">
+                  <th class="solu-koko" scope="row">Kaurahiutale <span class="tuote-tarkenne">täysjyvä</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">368</td>
+                  <td class="luku" data-otsikko="Proteiini, g">13</td>
+                  <td class="luku" data-otsikko="Rasva, g">7,4</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.035">0,035</meter><span class="tiheys-luku" aria-hidden="true">0,035</span></span></td>
+                </tr>
+                <tr class="rivi-hiilihydraatti">
+                  <th class="solu-koko" scope="row">Täysjyvätortilla</th>
+                  <td class="luku" data-otsikko="Energia, kcal">280</td>
+                  <td class="luku" data-otsikko="Proteiini, g">8</td>
+                  <td class="luku" data-otsikko="Rasva, g">5,5</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.029">0,029</meter><span class="tiheys-luku" aria-hidden="true">0,029</span></span></td>
+                </tr>
+                <tr class="rivi-hiilihydraatti">
+                  <th class="solu-koko" scope="row">Peruna <span class="tuote-tarkenne">kypsä</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">64</td>
+                  <td class="luku" data-otsikko="Proteiini, g">1,6</td>
+                  <td class="luku" data-otsikko="Rasva, g">0,1</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.025">0,025</meter><span class="tiheys-luku" aria-hidden="true">0,025</span></span></td>
+                </tr>
+                <tr class="rivi-rasva">
+                  <th class="solu-koko" scope="row">Saksanpähkinä <span class="likimaarainen">≈</span></th>
+                  <td class="luku" data-otsikko="Energia, kcal">680</td>
+                  <td class="luku" data-otsikko="Proteiini, g">16</td>
+                  <td class="luku" data-otsikko="Rasva, g">65</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0.024">0,024</meter><span class="tiheys-luku" aria-hidden="true">0,024</span></span></td>
+                </tr>
+                <tr class="rivi-rasva">
+                  <th class="solu-koko" scope="row">Rypsiöljy</th>
+                  <td class="luku" data-otsikko="Energia, kcal">900</td>
+                  <td class="luku" data-otsikko="Proteiini, g">0</td>
+                  <td class="luku" data-otsikko="Rasva, g">100</td>
+                  <td class="solu-koko" data-otsikko="Proteiinia / kcal"><span class="tiheys"><meter class="mittari" min="0" max="0.25" low="0.05" high="0.09" optimum="0.25" value="0">0,000</meter><span class="tiheys-luku" aria-hidden="true">0,000</span></span></td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="5">≈ tyypillinen arvo. Muut luvut ovat tuote-etiketeistä, ja ne vaihtelevat merkeittäin.</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="osio" id="huomioita">
+        <h2>Huomioita punnitsemiseen</h2>
+        <ul>
+          <li><strong>Kuiva vai kypsä:</strong> pasta, kvinoa ja kaura punnitaan kuivina. Kypsennettynä niiden paino kaksin- tai kolminkertaistuu, mutta energia pysyy samana.</li>
+          <li><strong>Raaka liha:</strong> jauheliha ja broileri punnitaan raakana. Paistaessa ne menettävät noin neljänneksen painostaan.</li>
+          <li><strong>Rasvat aina vaa'alla:</strong> gramma maapähkinävoita on 6 kcal ja gramma öljyä 9 kcal. Ruokalusikallinen voi painaa 15 tai 40 grammaa.</li>
+          <li><strong>Tonnikala ei korvaa lohta:</strong> vedessä säilötty tonnikala on lähes rasvatonta, joten siitä ei saa omega-3-rasvahappoja. Syö myös rasvaista kalaa.</li>
+          <li><strong>Ateriankorvike ei ole proteiinijuoma:</strong> 400 millilitran ateriankorvikkeessa voi olla 30 g proteiinia mutta yli 400 kcal. Se on 0,07 g/kcal, kun maitopohjaisessa proteiinijuomassa sama proteiini tulee noin 200 kilokalorista.</li>
+        </ul>
+      </section>
+
+      <section class="osio" id="ostoslista">
+        <h2>Ostoslista kauppaan</h2>
+        <p>Rastita tuotteet sitä mukaa, kun keräät ne koriin. Rastit eivät tallennu, vaan lista tyhjenee, kun lataat sivun uudelleen.</p>
+        <ul class="ostoslista">
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-1"><label class="ostos-teksti" for="osto-1">Tonnikala vedessä, 4 tölkkiä</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-2"><label class="ostos-teksti" for="osto-2">Kananmunanvalkuainen, 1 kg</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-3"><label class="ostos-teksti" for="osto-3">Broilerin rintafilee, 1 kg</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-4"><label class="ostos-teksti" for="osto-4">Skyr tai kreikkalainen jogurtti</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-5"><label class="ostos-teksti" for="osto-5">Kevytjuusto 5&nbsp;%</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-6"><label class="ostos-teksti" for="osto-6">Lohifilee, 2 palaa</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-7"><label class="ostos-teksti" for="osto-7">Mustat pavut tai kidneypavut</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-8"><label class="ostos-teksti" for="osto-8">Täysjyväpasta</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-9"><label class="ostos-teksti" for="osto-9">Kaurahiutaleet</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-10"><label class="ostos-teksti" for="osto-10">Pakastekasvikset</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-11"><label class="ostos-teksti" for="osto-11">Maapähkinävoi 100&nbsp;%</label></li>
+          <li class="ostos"><input class="valintaruutu ostos-valinta" type="checkbox" id="osto-12"><label class="ostos-teksti" for="osto-12">Pellavansiemenrouhe</label></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="alatunniste">
+    <div class="kehys alatunniste-sisus">
+      <div>
+        <p class="alatunniste-logo">Grammantarkka</p>
+        <p class="alatunniste-teksti">Opiskelijaprojekti etikettien lukemisesta, proteiinista ja järkevästä treenistä.</p>
+      </div>
+      <nav aria-label="Alatunnisteen valikko">
+        <ul class="alatunniste-lista">
+          <li><a class="alatunniste-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="alatunniste-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="alatunniste-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="alatunniste-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="alatunniste-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html">Tietoa</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html#palaute">Anna palautetta</a></li>
+        </ul>
+      </nav>
+      <p class="alatunniste-teksti">Sivuston tiedot ovat yleisiä ohjeita terveille aikuisille. Ne eivät korvaa lääkärin, ravitsemusterapeutin tai valmentajan neuvoja.</p>
+    </div>
+    <div class="kehys alatunniste-pohja">
+      <p class="alatunniste-pieni">© 2026 Vitalii Palikhov, Laurea-ammattikorkeakoulu</p>
+      <a class="alatunniste-linkki" href="#alku">Takaisin ylös</a>
+    </div>
+  </footer>
+  <script src="js/valikko.js" defer></script>
+</body>
+</html>

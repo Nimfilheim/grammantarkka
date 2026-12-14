@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Treeni – Grammantarkka</title>
+  <meta name="description" content="Voimaharjoittelu laihdutuksen aikana: viikkorytmi, kaksoisprogressio, toistoalueet, toistovara ja turvallinen paluu salille tauon jälkeen.">
+  <meta name="theme-color" content="#e9edf0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c2329" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/tyyli.css">
+</head>
+<body>
+  <a class="ohituslinkki" href="#sisalto">Siirry sisältöön</a>
+
+  <header class="ylatunniste" id="alku">
+    <div class="kehys ylatunniste-sisus">
+      <a class="logo" href="index.html">
+        <img class="logo-kuva" src="img/logo.svg" alt="" width="40" height="40">
+        <span>Grammantarkka</span>
+      </a>
+      <button class="valikko-nappi" type="button" aria-expanded="false" aria-controls="paavalikko">
+        <span class="valikko-ikoni"></span>
+        Valikko
+      </button>
+      <nav class="paavalikko" id="paavalikko" aria-label="Päävalikko">
+        <ul class="valikko-lista">
+          <li><a class="valikko-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="valikko-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="valikko-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="valikko-linkki" href="treeni.html" aria-current="page">Treeni</a></li>
+          <li><a class="valikko-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="valikko-linkki" href="tietoa.html">Tietoa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sisalto">
+    <div class="kehys">
+      <header class="sivun-otsikko">
+        <h1>Treeni kalorivajeella</h1>
+        <p class="ingressi">Laihduttaessa voimaharjoittelun tehtävä on kertoa keholle, että lihaksia tarvitaan edelleen. Silloin paino laskee rasvasta eikä lihaksista.</p>
+        <dl class="avainluvut">
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Treenejä viikossa</dt>
+            <dd class="avainluku-arvo">3–4</dd>
+          </div>
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Toistoja varaan</dt>
+            <dd class="avainluku-arvo">1–3</dd>
+          </div>
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Laskuvaihe</dt>
+            <dd class="avainluku-arvo">2–3 sekuntia</dd>
+          </div>
+        </dl>
+      </header>
+
+      <div class="sivupohja">
+        <nav class="sisallys" aria-labelledby="sisallys-otsikko">
+          <p class="sisallys-otsikko" id="sisallys-otsikko">Tällä sivulla</p>
+          <ul class="sisallys-lista">
+            <li><a class="sisallys-linkki" href="#viikkorytmi">Viikkorytmi</a></li>
+            <li><a class="sisallys-linkki" href="#progressio">Kaksoisprogressio</a></li>
+            <li><a class="sisallys-linkki" href="#toistoalueet">Toistoalueet</a></li>
+            <li><a class="sisallys-linkki" href="#toistovara">Toistovara</a></li>
+            <li><a class="sisallys-linkki" href="#turvallisesti">Turvallisesti</a></li>
+            <li><a class="sisallys-linkki" href="#tekniikka">Tekniikka</a></li>
+          </ul>
+        </nav>
+
+        <div class="sisalto-palsta">
+          <section class="osio" id="viikkorytmi">
+            <h2>Viikkorytmi: ylä ja ala vuorotellen</h2>
+            <p>Treenaa joka toinen päivä, vuorotellen ylä- ja alakroppaa. Kahdessa viikossa kertyy seitsemän treeniä eli 3–4 viikossa, ja sama lihasryhmä treenataan joka neljäs päivä.</p>
+            <ol class="viikkorytmi" aria-label="Kahden viikon treenirytmi">
+              <li class="paiva paiva-yla"><span class="paiva-nimi" aria-hidden="true">Ma</span><span class="paiva-tyyppi" aria-hidden="true">Ylä</span><span class="piilotettu">Maanantai: yläkroppa</span></li>
+              <li class="paiva paiva-lepo"><span class="paiva-nimi" aria-hidden="true">Ti</span><span class="paiva-tyyppi" aria-hidden="true">Lepo</span><span class="piilotettu">Tiistai: lepo</span></li>
+              <li class="paiva paiva-ala"><span class="paiva-nimi" aria-hidden="true">Ke</span><span class="paiva-tyyppi" aria-hidden="true">Ala</span><span class="piilotettu">Keskiviikko: alakroppa</span></li>
+              <li class="paiva paiva-lepo"><span class="paiva-nimi" aria-hidden="true">To</span><span class="paiva-tyyppi" aria-hidden="true">Lepo</span><span class="piilotettu">Torstai: lepo</span></li>
+              <li class="paiva paiva-yla"><span class="paiva-nimi" aria-hidden="true">Pe</span><span class="paiva-tyyppi" aria-hidden="true">Ylä</span><span class="piilotettu">Perjantai: yläkroppa</span></li>
+              <li class="paiva paiva-lepo"><span class="paiva-nimi" aria-hidden="true">La</span><span class="paiva-tyyppi" aria-hidden="true">Lepo</span><span class="piilotettu">Lauantai: lepo</span></li>
+              <li class="paiva paiva-ala"><span class="paiva-nimi" aria-hidden="true">Su</span><span class="paiva-tyyppi" aria-hidden="true">Ala</span><span class="piilotettu">Sunnuntai: alakroppa</span></li>
+              <li class="paiva paiva-lepo"><span class="paiva-nimi" aria-hidden="true">Ma</span><span class="paiva-tyyppi" aria-hidden="true">Lepo</span><span class="piilotettu">Maanantai: lepo</span></li>
+              <li class="paiva paiva-yla"><span class="paiva-nimi" aria-hidden="true">Ti</span><span class="paiva-tyyppi" aria-hidden="true">Ylä</span><span class="piilotettu">Tiistai: yläkroppa</span></li>
+              <li class="paiva paiva-lepo"><span class="paiva-nimi" aria-hidden="true">Ke</span><span class="paiva-tyyppi" aria-hidden="true">Lepo</span><span class="piilotettu">Keskiviikko: lepo</span></li>
+              <li class="paiva paiva-ala"><span class="paiva-nimi" aria-hidden="true">To</span><span class="paiva-tyyppi" aria-hidden="true">Ala</span><span class="piilotettu">Torstai: alakroppa</span></li>
+              <li class="paiva paiva-lepo"><span class="paiva-nimi" aria-hidden="true">Pe</span><span class="paiva-tyyppi" aria-hidden="true">Lepo</span><span class="piilotettu">Perjantai: lepo</span></li>
+              <li class="paiva paiva-yla"><span class="paiva-nimi" aria-hidden="true">La</span><span class="paiva-tyyppi" aria-hidden="true">Ylä</span><span class="piilotettu">Lauantai: yläkroppa</span></li>
+              <li class="paiva paiva-lepo"><span class="paiva-nimi" aria-hidden="true">Su</span><span class="paiva-tyyppi" aria-hidden="true">Lepo</span><span class="piilotettu">Sunnuntai: lepo</span></li>
+            </ol>
+            <p>Yläkropan päivänä tehdään esimerkiksi penkkipunnerrus, ylätalja, soutu ja hauiskääntö. Alakropan päivänä takakyykky, jalkaprässi, romanialainen maastaveto ja pohjenousu. Jos treeni jää väliin, jatka rytmiä siitä, mihin jäit.</p>
+          </section>
+
+          <section class="osio" id="progressio">
+            <h2>Kaksoisprogressio</h2>
+            <p>Kaksoisprogressiossa nostetaan ensin toistoja ja vasta sitten painoa. Tapa sopii laihdutukseen, koska edistyminen näkyy myös silloin, kun painoa ei voi lisätä joka viikko.</p>
+            <ol class="vaiheet">
+              <li class="vaihe">Valitse liikkeelle toistoalue, esimerkiksi 6–8, ja paino, jolla jaksat alarajan kaikissa sarjoissa 1–3 toistoa varaan.</li>
+              <li class="vaihe">Lisää toistoja samalla painolla treeni kerrallaan.</li>
+              <li class="vaihe">Kun saat ylärajan kaikissa sarjoissa, lisää painoa pienin mahdollinen askel. Penkkipunnerruksessa se on 2,5 kg.</li>
+              <li class="vaihe">Toistot putoavat taas alarajalle, ja kierros alkaa alusta.</li>
+            </ol>
+            <figure class="kaavio">
+              <figcaption class="kaavio-otsikko">Esimerkki: penkkipunnerrus, toistoalue 6–8, kahdeksan viikkoa</figcaption>
+              <ol class="progressio">
+                <li class="toisto toisto-6 paino-1"><span class="toisto-maara" aria-hidden="true">6</span><span class="toisto-paino" aria-hidden="true">40</span><span class="piilotettu">Viikko 1: 6 toistoa 40 kilolla</span></li>
+                <li class="toisto toisto-7 paino-1"><span class="toisto-maara" aria-hidden="true">7</span><span class="toisto-paino" aria-hidden="true">40</span><span class="piilotettu">Viikko 2: 7 toistoa 40 kilolla</span></li>
+                <li class="toisto toisto-8 paino-1"><span class="toisto-maara" aria-hidden="true">8</span><span class="toisto-paino" aria-hidden="true">40</span><span class="piilotettu">Viikko 3: 8 toistoa 40 kilolla, joten paino nousee</span></li>
+                <li class="toisto toisto-6 paino-2"><span class="toisto-maara" aria-hidden="true">6</span><span class="toisto-paino" aria-hidden="true">42,5</span><span class="piilotettu">Viikko 4: 6 toistoa 42,5 kilolla</span></li>
+                <li class="toisto toisto-7 paino-2"><span class="toisto-maara" aria-hidden="true">7</span><span class="toisto-paino" aria-hidden="true">42,5</span><span class="piilotettu">Viikko 5: 7 toistoa 42,5 kilolla</span></li>
+                <li class="toisto toisto-8 paino-2"><span class="toisto-maara" aria-hidden="true">8</span><span class="toisto-paino" aria-hidden="true">42,5</span><span class="piilotettu">Viikko 6: 8 toistoa 42,5 kilolla, joten paino nousee</span></li>
+                <li class="toisto toisto-6 paino-3"><span class="toisto-maara" aria-hidden="true">6</span><span class="toisto-paino" aria-hidden="true">45</span><span class="piilotettu">Viikko 7: 6 toistoa 45 kilolla</span></li>
+                <li class="toisto toisto-7 paino-3"><span class="toisto-maara" aria-hidden="true">7</span><span class="toisto-paino" aria-hidden="true">45</span><span class="piilotettu">Viikko 8: 7 toistoa 45 kilolla</span></li>
+              </ol>
+              <p class="kaavio-huom">Yksi pylväs on yksi viikko. Ylempi luku on toistot, alempi paino kiloina. Väri vaihtuu, kun paino nousee.</p>
+            </figure>
+            <p>Jos toistot eivät nouse kolmeen viikkoon, syy on yleensä liian vähäinen uni, liian suuri kalorivaje tai liian vähän proteiinia. Laihdutuksen aikana sekin on hyvä tulos, että voimat pysyvät ennallaan.</p>
+          </section>
+
+          <section class="osio" id="toistoalueet">
+            <h2>Toistoalueet</h2>
+            <p>Raskaissa perusliikkeissä käytetään pienempiä toistomääriä, koska tekniikka pysyy silloin hallinnassa. Pienissä liikkeissä painonlisäys on suhteessa suurempi, joten niissä toistoalue on laajempi. Tee jokaista liikettä 2–4 sarjaa.</p>
+            <div class="taulukko-kehys">
+              <table class="taulukko korttitaulukko">
+                <caption class="taulukko-otsikko">Toistoalue ja painonlisäys liikkeittäin</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Liike</th>
+                    <th scope="col">Toistoalue</th>
+                    <th scope="col">Lisäys, kun yläraja täyttyy</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th class="solu-koko" scope="row">Penkkipunnerrus</th>
+                    <td data-otsikko="Toistoalue">6–8</td>
+                    <td class="solu-tupla" data-otsikko="Lisäys, kun yläraja täyttyy">+2,5 kg</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Ylätalja</th>
+                    <td data-otsikko="Toistoalue">8–10</td>
+                    <td class="solu-tupla" data-otsikko="Lisäys, kun yläraja täyttyy">seuraava levy, 2,5–5 kg</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Takakyykky</th>
+                    <td data-otsikko="Toistoalue">6–8</td>
+                    <td class="solu-tupla" data-otsikko="Lisäys, kun yläraja täyttyy">+2,5–5 kg</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Jalkaprässi</th>
+                    <td data-otsikko="Toistoalue">8–10</td>
+                    <td class="solu-tupla" data-otsikko="Lisäys, kun yläraja täyttyy">+5–10 kg</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Hauiskääntö</th>
+                    <td data-otsikko="Toistoalue">10–15</td>
+                    <td class="solu-tupla" data-otsikko="Lisäys, kun yläraja täyttyy">+1–2 kg</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Pohjenousu</th>
+                    <td data-otsikko="Toistoalue">12–15</td>
+                    <td class="solu-tupla" data-otsikko="Lisäys, kun yläraja täyttyy">+5 kg</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="osio" id="toistovara">
+            <h2>Toistovara</h2>
+            <p>Toistovara kertoo, montako toistoa olisit vielä jaksanut hyvällä tekniikalla. Useimmat sarjat kannattaa lopettaa, kun varaa on 1–3 toistoa. Lihas saa lähes saman ärsykkeen kuin uupumukseen asti tehdyssä sarjassa, mutta palautuminen on nopeampaa.</p>
+            <ol class="asteikko" aria-label="Toistovara-asteikko">
+              <li class="aste"><span class="aste-luku">0</span><span class="aste-selite">ei yhtään enää</span></li>
+              <li class="aste aste-tavoite"><span class="aste-luku">1</span><span class="aste-selite">yksi olisi mennyt</span></li>
+              <li class="aste aste-tavoite"><span class="aste-luku">2</span><span class="aste-selite">kaksi olisi mennyt</span></li>
+              <li class="aste aste-tavoite"><span class="aste-luku">3</span><span class="aste-selite">kolme olisi mennyt</span></li>
+              <li class="aste"><span class="aste-luku">4+</span><span class="aste-selite">liian kevyt</span></li>
+            </ol>
+            <p>Keltaisella on tavoitealue. Viimeisen sarjan voi viedä nollaan pienissä liikkeissä, kuten hauiskäännössä. Kyykyssä ja penkkipunnerruksessa nollaan ei kannata mennä, koska epäonnistunut toisto raskaalla tangolla on loukkaantumisriski.</p>
+          </section>
+
+          <section class="osio" id="turvallisesti">
+            <h2>Turvallisesti</h2>
+            <ul class="turvalista">
+              <li class="turva">
+                <strong class="turva-otsikko">Jänteet tarvitsevat aikaa</strong>
+                Lihakset palaavat tauon jälkeen nopeasti, jänteet hitaammin. Treenaa ensimmäiset 2–3 viikkoa kevyemmillä painoilla, vaikka vanhat painot tuntuisivat menevän.
+              </li>
+              <li class="turva">
+                <strong class="turva-otsikko">Hengitä joka toistolla</strong>
+                Pitkä hengityksen pidättäminen nostaa verenpainetta jyrkästi. Vedä henki ennen toistoa, pidätä se lyhyesti raskaimman kohdan ajan ja puhalla ulos, kun nouset.
+              </li>
+              <li class="turva">
+                <strong class="turva-otsikko">Tanko yläselän päälle</strong>
+                Takakyykyssä tanko lepää yläselän lihasten päällä eikä niskan nikamilla. Jos tanko painaa niskaa, siirrä sitä alemmas.
+              </li>
+              <li class="turva">
+                <strong class="turva-otsikko">Ei treeniä kuumeessa</strong>
+                Kuumeessa rasitus kuormittaa sydäntä ja voi pahentaa infektiota. Palaa salille vasta, kun olet ollut kuumeeton ja oireeton, ja aloita kevyemmin.
+              </li>
+              <li class="turva turva-kiire">
+                <strong class="turva-otsikko">Äkillinen kova päänsärky</strong>
+                Lopeta treeni heti. Jos kipu on rajuin koskaan kokemasi tai siihen liittyy oksentelua, niskan jäykkyyttä, puutumista tai näköhäiriöitä, soita 112. Muuten soita Päivystysapuun 116&nbsp;117 ennen seuraavaa treeniä.
+              </li>
+              <li class="turva">
+                <strong class="turva-otsikko">Laske paino hallitusti</strong>
+                Laske paino 2–3 sekunnissa. Hallittu lasku pitää tekniikan kunnossa ja vähentää loukkaantumisriskiä.
+              </li>
+            </ul>
+          </section>
+
+          <section class="osio" id="tekniikka">
+            <h2>Tekniikka</h2>
+            <p>Kolmen perusliikkeen tärkeimmät kohdat. Avaa liike nähdäksesi ohjeet.</p>
+            <div class="ukk">
+              <details class="ukk-kohta">
+                <summary class="ukk-kysymys">Ylätalja</summary>
+                <div class="ukk-vastaus">
+                  <ul>
+                    <li>Ota ote hieman hartioita leveämmältä ja lukitse reidet tukien alle.</li>
+                    <li>Nosta rintakehä ja vedä lapaluut alas ennen kuin taivutat käsiä.</li>
+                    <li>Vedä tanko solisluiden kohdalle kyynärpäät kohti lantiota. Älä nojaa niin paljon taaksepäin, että liike muuttuu soudoksi.</li>
+                    <li>Päästä tanko hallitusti ylös, kunnes kädet ovat suorat.</li>
+                  </ul>
+                </div>
+              </details>
+              <details class="ukk-kohta">
+                <summary class="ukk-kysymys">Takakyykky</summary>
+                <div class="ukk-vastaus">
+                  <ul>
+                    <li>Aseta jalat hartioiden levyisesti, varpaat hieman ulospäin.</li>
+                    <li>Vedä henki ja jännitä keskivartalo ennen kuin lähdet alas.</li>
+                    <li>Laske lantio alas ja taakse niin, että polvet seuraavat varpaiden suuntaa. Mene niin syvälle kuin selkä pysyy suorana.</li>
+                    <li>Pidä paino koko jalkaterällä ja nouse työntämällä lattiaa alas.</li>
+                    <li>Säädä telineen turvatangot juuri alimman kohdan alapuolelle.</li>
+                  </ul>
+                </div>
+              </details>
+              <details class="ukk-kohta">
+                <summary class="ukk-kysymys">Penkkipunnerrus</summary>
+                <div class="ukk-vastaus">
+                  <ul>
+                    <li>Vedä lapaluut yhteen ja alas, ja pidä ne siellä koko sarjan ajan.</li>
+                    <li>Pidä jalat tukevasti lattiassa ja pakarat penkissä.</li>
+                    <li>Laske tanko rinnan alaosaan niin, että kyynärpäät ovat noin 45–70 asteen kulmassa vartaloon nähden.</li>
+                    <li>Punnerra ylös ja hieman taaksepäin. Käytä raskaissa sarjoissa turvatankoja tai avustajaa.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="alatunniste">
+    <div class="kehys alatunniste-sisus">
+      <div>
+        <p class="alatunniste-logo">Grammantarkka</p>
+        <p class="alatunniste-teksti">Opiskelijaprojekti etikettien lukemisesta, proteiinista ja järkevästä treenistä.</p>
+      </div>
+      <nav aria-label="Alatunnisteen valikko">
+        <ul class="alatunniste-lista">
+          <li><a class="alatunniste-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="alatunniste-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="alatunniste-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="alatunniste-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="alatunniste-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html">Tietoa</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html#palaute">Anna palautetta</a></li>
+        </ul>
+      </nav>
+      <p class="alatunniste-teksti">Sivuston tiedot ovat yleisiä ohjeita terveille aikuisille. Ne eivät korvaa lääkärin, ravitsemusterapeutin tai valmentajan neuvoja.</p>
+    </div>
+    <div class="kehys alatunniste-pohja">
+      <p class="alatunniste-pieni">© 2026 Vitalii Palikhov, Laurea-ammattikorkeakoulu</p>
+      <a class="alatunniste-linkki" href="#alku">Takaisin ylös</a>
+    </div>
+  </footer>
+  <script src="js/valikko.js" defer></script>
+</body>
+</html>

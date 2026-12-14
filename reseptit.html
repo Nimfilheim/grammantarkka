@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reseptit – Grammantarkka</title>
+  <meta name="description" content="Neljä arkiruokaa laihduttajalle: uunissa rapea kana, proteiiniletut, yön yli kaura ja kotikebab. Jokaisessa 47–66 g proteiinia annoksessa.">
+  <meta name="theme-color" content="#e9edf0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c2329" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/tyyli.css">
+</head>
+<body>
+  <a class="ohituslinkki" href="#sisalto">Siirry sisältöön</a>
+
+  <header class="ylatunniste" id="alku">
+    <div class="kehys ylatunniste-sisus">
+      <a class="logo" href="index.html">
+        <img class="logo-kuva" src="img/logo.svg" alt="" width="40" height="40">
+        <span>Grammantarkka</span>
+      </a>
+      <button class="valikko-nappi" type="button" aria-expanded="false" aria-controls="paavalikko">
+        <span class="valikko-ikoni"></span>
+        Valikko
+      </button>
+      <nav class="paavalikko" id="paavalikko" aria-label="Päävalikko">
+        <ul class="valikko-lista">
+          <li><a class="valikko-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="valikko-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="valikko-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="valikko-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="valikko-linkki" href="reseptit.html" aria-current="page">Reseptit</a></li>
+          <li><a class="valikko-linkki" href="tietoa.html">Tietoa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sisalto">
+    <div class="kehys">
+      <header class="sivun-otsikko ei-tulosteeseen">
+        <h1>Reseptit</h1>
+        <p class="ingressi">Neljä arkiruokaa, joissa jokaisessa on yli 0,1 g proteiinia kilokaloria kohden. Ne nostavat päivän keskiarvoa ja jättävät tilaa ruoille, joissa proteiinia on vähemmän.</p>
+        <dl class="avainluvut">
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Reseptejä</dt>
+            <dd class="avainluku-arvo">4</dd>
+          </div>
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Proteiinia annoksessa</dt>
+            <dd class="avainluku-arvo">47–66 g</dd>
+          </div>
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Energiaa annoksessa</dt>
+            <dd class="avainluku-arvo">419–523 kcal</dd>
+          </div>
+        </dl>
+      </header>
+
+      <nav aria-label="Reseptit">
+        <ul class="reseptivalikko">
+          <li class="reseptivalikko-kohta">
+            <a class="reseptikortti" href="#uunikana">
+              <img class="reseptikortti-kuva" src="img/resepti-kana.svg" alt="" width="72" height="72">
+              <span class="reseptikortti-nimi">Uunissa rapea kana</span>
+              <span class="reseptikortti-tiedot">450 kcal annos, 35 min ja maustuminen</span>
+              <span class="reseptikortti-proteiini">66 g proteiinia</span>
+            </a>
+          </li>
+          <li class="reseptivalikko-kohta">
+            <a class="reseptikortti" href="#proteiiniletut">
+              <img class="reseptikortti-kuva" src="img/resepti-letut.svg" alt="" width="72" height="72">
+              <span class="reseptikortti-nimi">Proteiiniletut</span>
+              <span class="reseptikortti-tiedot">419 kcal annos, 15 min</span>
+              <span class="reseptikortti-proteiini">47 g proteiinia</span>
+            </a>
+          </li>
+          <li class="reseptivalikko-kohta">
+            <a class="reseptikortti" href="#yon-yli-kaura">
+              <img class="reseptikortti-kuva" src="img/resepti-kaura.svg" alt="" width="72" height="72">
+              <span class="reseptikortti-nimi">Yön yli kaura</span>
+              <span class="reseptikortti-tiedot">523 kcal annos, 5 min illalla</span>
+              <span class="reseptikortti-proteiini">57 g proteiinia</span>
+            </a>
+          </li>
+          <li class="reseptivalikko-kohta">
+            <a class="reseptikortti" href="#kotikebab">
+              <img class="reseptikortti-kuva" src="img/resepti-kebab.svg" alt="" width="72" height="72">
+              <span class="reseptikortti-nimi">Kotikebab rullana</span>
+              <span class="reseptikortti-tiedot">512 kcal annos, 20 min</span>
+              <span class="reseptikortti-proteiini">60 g proteiinia</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <article class="resepti" id="uunikana">
+        <div class="resepti-paa">
+          <img class="resepti-kuva" src="img/resepti-kana.svg" alt="" width="88" height="88">
+          <div>
+            <h2 class="resepti-nimi">Uunissa rapea kana</h2>
+            <p class="resepti-meta">Kaksi annosta. Valmistusaika 35 minuuttia ja maustuminen vähintään 30 minuuttia. Ravintoarvot ovat yhtä annosta kohden.</p>
+          </div>
+        </div>
+        <dl class="makrot">
+          <div class="makro">
+            <dt class="makro-nimi">Energia</dt>
+            <dd class="makro-arvo">450 kcal</dd>
+          </div>
+          <div class="makro makro-korostus">
+            <dt class="makro-nimi">Proteiini</dt>
+            <dd class="makro-arvo">66 g</dd>
+          </div>
+          <div class="makro">
+            <dt class="makro-nimi">Hiilihydraatit</dt>
+            <dd class="makro-arvo">25 g</dd>
+          </div>
+          <div class="makro">
+            <dt class="makro-nimi">Rasva</dt>
+            <dd class="makro-arvo">9,5 g</dd>
+          </div>
+        </dl>
+        <div class="resepti-osat">
+          <div>
+            <h3>Ainekset</h3>
+            <ul class="ainekset">
+              <li class="aines"><span class="maara">500 g</span> broilerin sisäfileitä tai rintafileetä</li>
+              <li class="aines"><span class="maara">100 g</span> kreikkalaista jogurttia 0&nbsp;%</li>
+              <li class="aines"><span class="maara">50 g</span> maissihiutaleita</li>
+              <li class="aines"><span class="maara">10 g</span> rypsiöljyä eli 2 tl</li>
+            </ul>
+            <h4 class="ainesryhma">Maustesekoitus</h4>
+            <ul class="ainekset">
+              <li class="aines"><span class="maara">2 tl</span> savupaprikajauhetta</li>
+              <li class="aines"><span class="maara">1 tl</span> valkosipulijauhetta</li>
+              <li class="aines"><span class="maara">1 tl</span> sipulijauhetta</li>
+              <li class="aines"><span class="maara">½ tl</span> mustapippuria</li>
+              <li class="aines"><span class="maara">½ tl</span> cayennepippuria</li>
+              <li class="aines"><span class="maara">½ tl</span> suolaa</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Valmistus</h3>
+            <ol class="vaiheet">
+              <li class="vaihe">Leikkaa fileet 2–3 cm leveiksi suikaleiksi. Sekoita jogurttiin puolet maustesekoituksesta ja käännä suikaleet seokseen. Anna maustua jääkaapissa vähintään 30 minuuttia, mieluiten yön yli.</li>
+              <li class="vaihe">Kuumenna uuni 220 asteeseen. Murskaa maissihiutaleet pussissa kaulimella karkeaksi muruksi ja sekoita joukkoon loput mausteet.</li>
+              <li class="vaihe">Pyöritä suikaleet murussa ja painele muru kiinni joka puolelle.</li>
+              <li class="vaihe">Nosta suikaleet ritilälle uunipellin päälle, jotta ilma kiertää ja pohjakin rapeutuu. Valuta öljy ohuena nauhana pinnalle.</li>
+              <li class="vaihe">Paista 20–25 minuuttia, kunnes pinta on rapea ja lihan sisälämpötila on 75 astetta.</li>
+            </ol>
+            <p class="vinkki"><strong>Vinkki:</strong> ritilä on tärkein vaihe. Pellin päällä pohja jää jogurtin kosteuteen ja muuttuu pehmeäksi.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="resepti" id="proteiiniletut">
+        <div class="resepti-paa">
+          <img class="resepti-kuva" src="img/resepti-letut.svg" alt="" width="88" height="88">
+          <div>
+            <h2 class="resepti-nimi">Proteiiniletut</h2>
+            <p class="resepti-meta">Yksi annos eli kolme paksua lettua. Valmistusaika 15 minuuttia. Ravintoarvot sisältävät täytteet.</p>
+          </div>
+        </div>
+        <figure class="resepti-kuvat">
+          <img src="img/kuvat/resepti-letut-uuni-800.jpg"
+               srcset="img/kuvat/resepti-letut-uuni-400.jpg 400w,
+                       img/kuvat/resepti-letut-uuni-800.jpg 800w,
+                       img/kuvat/resepti-letut-uuni-1600.jpg 1600w"
+               sizes="(min-width: 48em) 24rem, 90vw"
+               width="1659" height="2212" loading="lazy" decoding="async"
+               alt="Proteiinilettutaikina paistettuna uunivuoassa leivinpaperin päällä.">
+          <img src="img/kuvat/resepti-letut-annos-800.jpg"
+               srcset="img/kuvat/resepti-letut-annos-400.jpg 400w,
+                       img/kuvat/resepti-letut-annos-800.jpg 800w,
+                       img/kuvat/resepti-letut-annos-1600.jpg 1600w"
+               sizes="(min-width: 48em) 24rem, 90vw"
+               width="1659" height="2212" loading="lazy" decoding="async"
+               alt="Valmis annos lautasella, päällä banaaniviipaleita.">
+          <figcaption>Uunivuoassa kerralla, sitten paloiksi. Omat kuvat.</figcaption>
+        </figure>
+        <dl class="makrot">
+          <div class="makro">
+            <dt class="makro-nimi">Energia</dt>
+            <dd class="makro-arvo">419 kcal</dd>
+          </div>
+          <div class="makro makro-korostus">
+            <dt class="makro-nimi">Proteiini</dt>
+            <dd class="makro-arvo">47 g</dd>
+          </div>
+          <div class="makro">
+            <dt class="makro-nimi">Hiilihydraatit</dt>
+            <dd class="makro-arvo">23 g</dd>
+          </div>
+          <div class="makro">
+            <dt class="makro-nimi">Rasva</dt>
+            <dd class="makro-arvo">14 g</dd>
+          </div>
+        </dl>
+        <div class="resepti-osat">
+          <div>
+            <h3>Ainekset</h3>
+            <ul class="ainekset">
+              <li class="aines"><span class="maara">120 g</span> kananmunanvalkuaista</li>
+              <li class="aines"><span class="maara">1</span> kananmuna, noin 60 g</li>
+              <li class="aines"><span class="maara">30 g</span> kaurahiutaleita</li>
+              <li class="aines"><span class="maara">20 g</span> vaniljanmakuista heraproteiinijauhetta</li>
+              <li class="aines"><span class="maara">½ tl</span> leivinjauhetta</li>
+              <li class="aines"><span class="maara">1 tl</span> kanelia</li>
+            </ul>
+            <h4 class="ainesryhma">Päälle</h4>
+            <ul class="ainekset">
+              <li class="aines"><span class="maara">50 g</span> maustamatonta skyria</li>
+              <li class="aines"><span class="maara">10 g</span> maapähkinävoita</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Valmistus</h3>
+            <ol class="vaiheet">
+              <li class="vaihe">Surauta valkuaiset, kananmuna, kaurahiutaleet, proteiinijauhe, leivinjauhe ja kaneli sauvasekoittimella tasaiseksi taikinaksi. Anna turvota viisi minuuttia.</li>
+              <li class="vaihe">Kuumenna tarttumaton pannu keskilämmölle.</li>
+              <li class="vaihe">Paista kolme lettua. Käännä, kun pinnalle nousee kuplia, noin kahden minuutin kuluttua.</li>
+              <li class="vaihe">Nosta letuille skyr ja maapähkinävoi.</li>
+            </ol>
+            <p class="vinkki"><strong>Vinkki:</strong> proteiinijauhe kuivuu ja muuttuu kumiseksi kovalla lämmöllä. Pidä pannu keskilämmöllä ja jauheen määrä pienenä. Marjat päälle lisäävät vähän energiaa: 100 g mustikoita on noin 45 kcal.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="resepti" id="yon-yli-kaura">
+        <div class="resepti-paa">
+          <img class="resepti-kuva" src="img/resepti-kaura.svg" alt="" width="88" height="88">
+          <div>
+            <h2 class="resepti-nimi">Yön yli kaura</h2>
+            <p class="resepti-meta">Yksi annos. Valmistusaika 5 minuuttia illalla, sitten jääkaappiin yöksi.</p>
+          </div>
+        </div>
+        <dl class="makrot">
+          <div class="makro">
+            <dt class="makro-nimi">Energia</dt>
+            <dd class="makro-arvo">523 kcal</dd>
+          </div>
+          <div class="makro makro-korostus">
+            <dt class="makro-nimi">Proteiini</dt>
+            <dd class="makro-arvo">57 g</dd>
+          </div>
+          <div class="makro">
+            <dt class="makro-nimi">Hiilihydraatit</dt>
+            <dd class="makro-arvo">46 g</dd>
+          </div>
+          <div class="makro">
+            <dt class="makro-nimi">Rasva</dt>
+            <dd class="makro-arvo">10 g</dd>
+          </div>
+        </dl>
+        <div class="resepti-osat">
+          <div>
+            <h3>Ainekset</h3>
+            <ul class="ainekset">
+              <li class="aines"><span class="maara">50 g</span> kaurahiutaleita</li>
+              <li class="aines"><span class="maara">2 dl</span> rasvatonta maitoa</li>
+              <li class="aines"><span class="maara">110 g</span> maustamatonta skyria</li>
+              <li class="aines"><span class="maara">40 g</span> heraproteiinijauhetta</li>
+              <li class="aines"><span class="maara">10 g</span> chiansiemeniä eli 1 rkl</li>
+              <li class="aines"><span class="maara">½ tl</span> kanelia</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Valmistus</h3>
+            <ol class="vaiheet">
+              <li class="vaihe">Sekoita kaura, proteiinijauhe, chiansiemenet ja kaneli kannelliseen purkkiin. Kun kuivat aineet sekoitetaan ensin, jauhe ei paakkuunnu.</li>
+              <li class="vaihe">Lisää maito ja skyr ja sekoita tasaiseksi.</li>
+              <li class="vaihe">Sulje kansi ja nosta purkki jääkaappiin yöksi tai vähintään neljäksi tunniksi.</li>
+              <li class="vaihe">Jos puuro on aamulla liian paksua, lisää tilkka maitoa. Syö kylmänä tai lämmitä mikroaaltouunissa.</li>
+            </ol>
+            <p class="vinkki"><strong>Vinkki:</strong> tee kolme purkkia kerralla. Ne säilyvät jääkaapissa kolme päivää, ja aamupala on valmis ennen aikaista vuoroa.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="resepti" id="kotikebab">
+        <div class="resepti-paa">
+          <img class="resepti-kuva" src="img/resepti-kebab.svg" alt="" width="88" height="88">
+          <div>
+            <h2 class="resepti-nimi">Kotikebab rullana</h2>
+            <p class="resepti-meta">Yksi annos. Valmistusaika 20 minuuttia.</p>
+          </div>
+        </div>
+        <dl class="makrot">
+          <div class="makro">
+            <dt class="makro-nimi">Energia</dt>
+            <dd class="makro-arvo">512 kcal</dd>
+          </div>
+          <div class="makro makro-korostus">
+            <dt class="makro-nimi">Proteiini</dt>
+            <dd class="makro-arvo">60 g</dd>
+          </div>
+          <div class="makro">
+            <dt class="makro-nimi">Hiilihydraatit</dt>
+            <dd class="makro-arvo">47 g</dd>
+          </div>
+          <div class="makro">
+            <dt class="makro-nimi">Rasva</dt>
+            <dd class="makro-arvo">8,1 g</dd>
+          </div>
+        </dl>
+        <div class="resepti-osat">
+          <div>
+            <h3>Ainekset</h3>
+            <ul class="ainekset">
+              <li class="aines"><span class="maara">200 g</span> broilerin rintafileetä</li>
+              <li class="aines"><span class="maara">1 tl</span> kebabmaustetta</li>
+              <li class="aines"><span class="maara">1</span> iso vehnätortilla, noin 75 g</li>
+              <li class="aines"><span class="maara">150 g</span> kaalia, tomaattia ja punasipulia</li>
+            </ul>
+            <h4 class="ainesryhma">Kastike</h4>
+            <ul class="ainekset">
+              <li class="aines"><span class="maara">50 g</span> kreikkalaista jogurttia 0&nbsp;%</li>
+              <li class="aines"><span class="maara">30 g</span> raastettua kurkkua</li>
+              <li class="aines"><span class="maara">½</span> valkosipulinkynsi</li>
+              <li class="aines"><span class="maara">ripaus</span> suolaa</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Valmistus</h3>
+            <ol class="vaiheet">
+              <li class="vaihe">Leikkaa fileet ohuiksi suikaleiksi syitä vastaan ja sekoita joukkoon kebabmauste.</li>
+              <li class="vaihe">Paista suikaleita kuumalla tarttumattomalla pannulla 5–6 minuuttia, kunnes ne ovat kypsiä ja reunoilta ruskeita. Kun pannu on kuuma, liha ruskistuu ilman öljyä.</li>
+              <li class="vaihe">Purista kurkkuraasteesta neste pois. Sekoita jogurtti, kurkku, puristettu valkosipuli ja suola kastikkeeksi.</li>
+              <li class="vaihe">Lämmitä tortilla kuivalla pannulla. Levitä kastike, lisää kasvikset ja kana ja kääri tiukaksi rullaksi.</li>
+            </ol>
+            <p class="vinkki"><strong>Vinkki:</strong> paista kerralla kolmen annoksen kanat. Kypsä kana säilyy jääkaapissa kaksi päivää, ja rulla on koottu viidessä minuutissa.</p>
+          </div>
+        </div>
+      </article>
+
+      <aside class="huomio ei-tulosteeseen">
+        <p class="huomio-otsikko">Reseptit paperille</p>
+        <p class="huomio-teksti">Jokainen resepti tulostuu omalle sivulleen ilman valikkoja. Avaa selaimen tulostus näppäinyhdistelmällä Ctrl + P tai Macissa Cmd + P.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alatunniste">
+    <div class="kehys alatunniste-sisus">
+      <div>
+        <p class="alatunniste-logo">Grammantarkka</p>
+        <p class="alatunniste-teksti">Opiskelijaprojekti etikettien lukemisesta, proteiinista ja järkevästä treenistä.</p>
+      </div>
+      <nav aria-label="Alatunnisteen valikko">
+        <ul class="alatunniste-lista">
+          <li><a class="alatunniste-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="alatunniste-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="alatunniste-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="alatunniste-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="alatunniste-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html">Tietoa</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html#palaute">Anna palautetta</a></li>
+        </ul>
+      </nav>
+      <p class="alatunniste-teksti">Sivuston tiedot ovat yleisiä ohjeita terveille aikuisille. Ne eivät korvaa lääkärin, ravitsemusterapeutin tai valmentajan neuvoja.</p>
+    </div>
+    <div class="kehys alatunniste-pohja">
+      <p class="alatunniste-pieni">© 2026 Vitalii Palikhov, Laurea-ammattikorkeakoulu</p>
+      <a class="alatunniste-linkki" href="#alku">Takaisin ylös</a>
+    </div>
+  </footer>
+  <script src="js/valikko.js" defer></script>
+</body>
+</html>

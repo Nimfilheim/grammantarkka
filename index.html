@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grammantarkka – syö ja treenaa ilman arvailua</title>
+  <meta name="description" content="Opi lukemaan elintarvikkeiden etikettejä, vertaamaan tuotteita proteiinitiheyden mukaan ja treenaamaan järkevästi laihdutuksen aikana.">
+  <meta name="theme-color" content="#e9edf0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c2329" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/tyyli.css">
+</head>
+<body>
+  <a class="ohituslinkki" href="#sisalto">Siirry sisältöön</a>
+
+  <header class="ylatunniste" id="alku">
+    <div class="kehys ylatunniste-sisus">
+      <a class="logo" href="index.html">
+        <img class="logo-kuva" src="img/logo.svg" alt="" width="40" height="40">
+        <span>Grammantarkka</span>
+      </a>
+      <button class="valikko-nappi" type="button" aria-expanded="false" aria-controls="paavalikko">
+        <span class="valikko-ikoni"></span>
+        Valikko
+      </button>
+      <nav class="paavalikko" id="paavalikko" aria-label="Päävalikko">
+        <ul class="valikko-lista">
+          <li><a class="valikko-linkki" href="index.html" aria-current="page">Etusivu</a></li>
+          <li><a class="valikko-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="valikko-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="valikko-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="valikko-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="valikko-linkki" href="tietoa.html">Tietoa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sisalto">
+    <section class="sankari" aria-labelledby="sankari-otsikko">
+      <div class="kehys sankari-ruudukko">
+        <div>
+          <h1 class="sankari-otsikko" id="sankari-otsikko">Kaksi lukua riittää.</h1>
+          <p class="ingressi">Laihduttaessa seuraat energiaa ja proteiinia. Molemmat löytyvät jokaisen elintarvikkeen etiketistä, kun tiedät, mistä katsoa, ja punnitset annoksesi.</p>
+          <div class="toiminnot">
+            <a class="nappi nappi-paa" href="ravinto.html#sanasto">Opi lukemaan etiketti</a>
+            <a class="nappi nappi-toissijainen" href="tuotteet.html">Vertaa tuotteita</a>
+          </div>
+        </div>
+
+        <figure class="etiketti-kehys">
+          <div class="etiketti">
+            <p class="tarra"><span class="tarra-teksti">Punnitse, älä arvaa</span></p>
+            <p class="etiketti-otsikko">Ravintosisältö</p>
+            <p class="etiketti-alaotsikko">päivässä</p>
+            <dl class="etiketti-rivit">
+              <div class="etiketti-rivi etiketti-rivi-paksu">
+                <dt class="etiketti-nimi">Energia</dt>
+                <dd class="etiketti-arvo">2&nbsp;000 kcal</dd>
+              </div>
+              <div class="etiketti-rivi">
+                <dt class="etiketti-nimi">Rasva</dt>
+                <dd class="etiketti-arvo">vähintään 70 g</dd>
+              </div>
+              <div class="etiketti-rivi etiketti-rivi-sisennys">
+                <dt class="etiketti-nimi">josta tyydyttynyttä</dt>
+                <dd class="etiketti-arvo">enintään 22 g</dd>
+              </div>
+              <div class="etiketti-rivi">
+                <dt class="etiketti-nimi">Hiilihydraatit</dt>
+                <dd class="etiketti-arvo">noin 160 g</dd>
+              </div>
+              <div class="etiketti-rivi etiketti-rivi-korostus">
+                <dt class="etiketti-nimi">Proteiini</dt>
+                <dd class="etiketti-arvo">180 g</dd>
+              </div>
+            </dl>
+            <p class="etiketti-alaviite">180 grammaa proteiinia 2&nbsp;000 kilokalorista on keskimäärin 0,09 g jokaista kilokaloria kohden.</p>
+          </div>
+          <figcaption class="etiketti-kuvateksti">Esimerkkipäivä 85-kiloiselle miehelle, joka laihduttaa ja käy salilla.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="etusivu-osio" aria-labelledby="jakauma-otsikko">
+      <div class="kehys jakauma">
+        <div class="donitsi" role="img" aria-label="Energian jakauma: proteiini 36 prosenttia, rasva 31,5 prosenttia ja hiilihydraatit 32,5 prosenttia.">
+          <span class="donitsi-keskus">2&nbsp;000<span class="donitsi-yksikko">kcal</span></span>
+        </div>
+        <div>
+          <h2 id="jakauma-otsikko">Mihin 2&nbsp;000 kilokaloria jakautuu</h2>
+          <p class="osio-johdanto">Proteiinissa ja hiilihydraateissa on 4 kcal grammaa kohden, rasvassa 9 kcal. Kun proteiinin ja rasvan määrät on päätetty, hiilihydraatit täyttävät loput ja antavat energiaa treeniin.</p>
+          <dl class="selite">
+            <div class="selite-rivi vari-sininen">
+              <dt class="selite-nimi">Proteiini</dt>
+              <dd class="selite-arvo">180 g = 720 kcal (36&nbsp;%)</dd>
+            </div>
+            <div class="selite-rivi vari-musta">
+              <dt class="selite-nimi">Rasva</dt>
+              <dd class="selite-arvo">70 g = 630 kcal (31,5&nbsp;%)</dd>
+            </div>
+            <div class="selite-rivi vari-harmaa">
+              <dt class="selite-nimi">Hiilihydraatit</dt>
+              <dd class="selite-arvo">loput 650 kcal (32,5&nbsp;%)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="etusivu-osio" aria-labelledby="osastot-otsikko">
+      <div class="kehys">
+        <h2 id="osastot-otsikko">Mitä sivustolta löytyy</h2>
+        <ul class="osastot">
+          <li class="osasto">
+            <h3 class="osasto-otsikko"><a class="osasto-linkki" href="ravinto.html">Ravinto</a></h3>
+            <p class="osasto-kuvaus">Energia, proteiini ja rasvan laatu sekä etiketin sanasto.</p>
+            <ul class="osasto-faktat">
+              <li class="osasto-fakta">Proteiinia 1,6–2,2 g painokiloa kohden</li>
+              <li class="osasto-fakta">Tyydyttynyttä rasvaa alle 10 % energiasta</li>
+            </ul>
+          </li>
+          <li class="osasto">
+            <h3 class="osasto-otsikko"><a class="osasto-linkki" href="tuotteet.html">Tuotteet</a></h3>
+            <p class="osasto-kuvaus">25 elintarviketta järjestyksessä sen mukaan, paljonko proteiinia saat kilokaloria kohden.</p>
+            <ul class="osasto-faktat">
+              <li class="osasto-fakta">Tonnikala 0,24 g/kcal</li>
+              <li class="osasto-fakta">Maapähkinävoi 0,05 g/kcal</li>
+            </ul>
+          </li>
+          <li class="osasto">
+            <h3 class="osasto-otsikko"><a class="osasto-linkki" href="treeni.html">Treeni</a></h3>
+            <p class="osasto-kuvaus">Viikkorytmi, kaksoisprogressio ja turvallinen eteneminen tauon jälkeen.</p>
+            <ul class="osasto-faktat">
+              <li class="osasto-fakta">Ylä- ja alakroppa vuorotellen</li>
+              <li class="osasto-fakta">1–3 toistoa varaan joka sarjassa</li>
+            </ul>
+          </li>
+          <li class="osasto">
+            <h3 class="osasto-otsikko"><a class="osasto-linkki" href="reseptit.html">Reseptit</a></h3>
+            <p class="osasto-kuvaus">Neljä arkiruokaa, joissa on 47–66 g proteiinia annoksessa.</p>
+            <ul class="osasto-faktat">
+              <li class="osasto-fakta">Uunissa rapea kana: 66 g</li>
+              <li class="osasto-fakta">Proteiiniletut: 47 g</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="etusivu-osio" aria-labelledby="periaatteet-otsikko">
+      <div class="kehys">
+        <h2 id="periaatteet-otsikko">Kolme tapaa, jotka tekevät laskemisesta helppoa</h2>
+        <ul class="periaatteet">
+          <li>
+            <img class="periaate-ikoni" src="img/ikoni-vaaka.svg" alt="" width="56" height="56">
+            <h3>Punnitse</h3>
+            <p>Ruokalusikallinen maapähkinävoita voi painaa 15 tai 40 grammaa. Ero on yli 150 kilokaloria. Keittiövaaka poistaa arvailun.</p>
+          </li>
+          <li>
+            <img class="periaate-ikoni" src="img/ikoni-annos.svg" alt="" width="56" height="56">
+            <h3>Laske syömäsi annos</h3>
+            <p>Etiketin luvut ovat 100 grammaa kohden. Kerro ne syömälläsi määrällä: 150 grammaa lohta on puolitoista kertaa etiketin arvot.</p>
+          </li>
+          <li>
+            <img class="periaate-ikoni" src="img/ikoni-ainekset.svg" alt="" width="56" height="56">
+            <h3>Lue ainesosaluettelo</h3>
+            <p>Ainesosat luetellaan painon mukaan suurimmasta pienimpään. Jos öljy tai sokeri on kolmen ensimmäisen joukossa, tuotteessa on todennäköisesti paljon energiaa.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alatunniste">
+    <div class="kehys alatunniste-sisus">
+      <div>
+        <p class="alatunniste-logo">Grammantarkka</p>
+        <p class="alatunniste-teksti">Opiskelijaprojekti etikettien lukemisesta, proteiinista ja järkevästä treenistä.</p>
+      </div>
+      <nav aria-label="Alatunnisteen valikko">
+        <ul class="alatunniste-lista">
+          <li><a class="alatunniste-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="alatunniste-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="alatunniste-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="alatunniste-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="alatunniste-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html">Tietoa</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html#palaute">Anna palautetta</a></li>
+        </ul>
+      </nav>
+      <p class="alatunniste-teksti">Sivuston tiedot ovat yleisiä ohjeita terveille aikuisille. Ne eivät korvaa lääkärin, ravitsemusterapeutin tai valmentajan neuvoja.</p>
+    </div>
+    <div class="kehys alatunniste-pohja">
+      <p class="alatunniste-pieni">© 2026 Vitalii Palikhov, Laurea-ammattikorkeakoulu</p>
+      <a class="alatunniste-linkki" href="#alku">Takaisin ylös</a>
+    </div>
+  </footer>
+  <script src="js/valikko.js" defer></script>
+</body>
+</html>

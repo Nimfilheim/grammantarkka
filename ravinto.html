@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ravinto – Grammantarkka</title>
+  <meta name="description" content="Energia, proteiini, rasvan laatu ja hiilihydraatit laihdutuksen aikana sekä elintarvike-etiketin sanasto ja pakkausten väitteet.">
+  <meta name="theme-color" content="#e9edf0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c2329" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/tyyli.css">
+</head>
+<body>
+  <a class="ohituslinkki" href="#sisalto">Siirry sisältöön</a>
+
+  <header class="ylatunniste" id="alku">
+    <div class="kehys ylatunniste-sisus">
+      <a class="logo" href="index.html">
+        <img class="logo-kuva" src="img/logo.svg" alt="" width="40" height="40">
+        <span>Grammantarkka</span>
+      </a>
+      <button class="valikko-nappi" type="button" aria-expanded="false" aria-controls="paavalikko">
+        <span class="valikko-ikoni"></span>
+        Valikko
+      </button>
+      <nav class="paavalikko" id="paavalikko" aria-label="Päävalikko">
+        <ul class="valikko-lista">
+          <li><a class="valikko-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="valikko-linkki" href="ravinto.html" aria-current="page">Ravinto</a></li>
+          <li><a class="valikko-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="valikko-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="valikko-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="valikko-linkki" href="tietoa.html">Tietoa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sisalto">
+    <div class="kehys">
+      <header class="sivun-otsikko">
+        <h1>Ravinto ilman arvailua</h1>
+        <p class="ingressi">Laihduttaessa riittää, että seuraat energiaa ja proteiinia. Rasvalle pidetään alaraja, ja hiilihydraatit täyttävät loput.</p>
+        <dl class="avainluvut">
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Painon lasku viikossa</dt>
+            <dd class="avainluku-arvo">0,5–1 % painosta</dd>
+          </div>
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Proteiini</dt>
+            <dd class="avainluku-arvo">1,6–2,2 g/kg</dd>
+          </div>
+          <div class="avainluku">
+            <dt class="avainluku-nimi">Rasva vähintään</dt>
+            <dd class="avainluku-arvo">0,8 g/kg</dd>
+          </div>
+        </dl>
+      </header>
+
+      <div class="sivupohja">
+        <nav class="sisallys" aria-labelledby="sisallys-otsikko">
+          <p class="sisallys-otsikko" id="sisallys-otsikko">Tällä sivulla</p>
+          <ul class="sisallys-lista">
+            <li><a class="sisallys-linkki" href="#energia">Energia</a></li>
+            <li><a class="sisallys-linkki" href="#proteiini">Proteiini</a></li>
+            <li><a class="sisallys-linkki" href="#rasva">Rasva</a></li>
+            <li><a class="sisallys-linkki" href="#hiilihydraatit">Hiilihydraatit ja kuitu</a></li>
+            <li><a class="sisallys-linkki" href="#sanasto">Etiketin sanasto</a></li>
+            <li><a class="sisallys-linkki" href="#vaitteet">Väitteet pakkauksissa</a></li>
+            <li><a class="sisallys-linkki" href="#ukk">Usein kysyttyä</a></li>
+          </ul>
+        </nav>
+
+        <div class="sisalto-palsta">
+          <section class="osio" id="energia">
+            <h2>Energia: pieni ja tasainen vaje</h2>
+            <p>Paino laskee, kun syöt vähemmän energiaa kuin kulutat. Sopiva vauhti on 0,5–1 % kehon painosta viikossa. Silloin lihasmassa säilyy todennäköisemmin ja treeni kulkee.</p>
+            <figure class="kaavio">
+              <figcaption class="kaavio-otsikko">Esimerkki: syöt 2&nbsp;000 kcal ja kulutat 2&nbsp;770 kcal päivässä</figcaption>
+              <div class="vajepalkki" role="img" aria-label="Päivän kulutus on 2 770 kilokaloria. Siitä 2 000 kilokaloria tulee ruoasta ja 770 kilokaloria kehon omista varastoista."></div>
+              <p class="vajepalkki-selitteet"><span>Ruoasta 2&nbsp;000 kcal</span><span>Vaje 770 kcal</span></p>
+              <p class="kaavio-huom">770 kilokalorin päivittäinen vaje vastaa noin 0,7 kg rasvaa viikossa (7 × 770 ÷ 7&nbsp;700).</p>
+            </figure>
+            <p>Kulutuksen voi arvioida kaavalla, mutta tarkin luku saadaan omasta seurannasta. Kun tiedät keskimääräisen syömisesi ja painon muutoksen kahden–kolmen viikon ajalta, kulutus on:</p>
+            <p class="kaava">kulutus ≈ syöminen + painon lasku (kg/vko) × 7&nbsp;700 ÷ 7</p>
+            <p>Kilogramma kehon rasvaa vastaa noin 7&nbsp;700 kilokaloria. Jos syöt 2&nbsp;000 kcal päivässä ja paino laskee 0,7 kg viikossa, kulutus on noin 2&nbsp;000 + 0,7 × 7&nbsp;700 ÷ 7 = 2&nbsp;770 kcal.</p>
+          </section>
+
+          <section class="osio" id="proteiini">
+            <h2>Proteiini: 1,6–2,2 g painokiloa kohden</h2>
+            <p>Proteiini auttaa säilyttämään lihasmassan vajeen aikana, ja se pitää kylläisenä pidempään kuin hiilihydraatit tai rasva. Tutkimuskatsauksen mukaan voimaharjoittelun tuoma lihaskasvu ei juuri enää parane, kun proteiinia saa yli 1,6 g painokiloa kohden. Ylärajana pidetään noin 2,2 grammaa. Laihduttaessa kannattaa pysyä haarukan yläpäässä.</p>
+            <p>Kansalliset ravitsemussuositukset (10–20 % energiasta) on tehty koko väestölle. Kun treenaat ja syöt kalorivajeella, tarve on suurempi.</p>
+            <h3>Proteiinitiheys</h3>
+            <p>Kun tavoite on tiedossa, ruokia voi verrata yhdellä luvulla: montako grammaa proteiinia saat jokaista kilokaloria kohden.</p>
+            <p class="kaava">proteiinitiheys = proteiini (g) ÷ energia (kcal)</p>
+            <p>Jos tavoite on 180 g proteiinia 2&nbsp;000 kilokalorista, päivän keskiarvon pitää olla 0,09 g/kcal. Sitä tiheämmät ruoat nostavat päivän proteiinia, harvemmat laimentavat sitä.</p>
+            <ul>
+              <li>Tonnikala vedessä: 26 g ÷ 110 kcal = 0,24</li>
+              <li>Skyr: 11 g ÷ 62 kcal = 0,18</li>
+              <li>Kananmuna: 12,6 g ÷ 143 kcal = 0,09</li>
+              <li>Maapähkinävoi: 30 g ÷ 607 kcal = 0,05</li>
+            </ul>
+            <p><a href="tuotteet.html">Katso 25 tuotteen vertailu tuotesivulta.</a></p>
+          </section>
+
+          <section class="osio" id="rasva">
+            <h2>Rasva: alaraja ja laatu</h2>
+            <p>Rasvaa tarvitaan hormonitoimintaan ja rasvaliukoisten A-, D-, E- ja K-vitamiinien imeytymiseen. Hyvä alaraja on noin 0,8 g painokiloa kohden. Ravitsemussuositusten mukaan rasvasta saadaan 25–40 % energiasta.</p>
+            <p>Määrää tärkeämpää on laatu. Tyydyttynyttä rasvaa suositellaan alle 10 % energiasta: 2&nbsp;000 kilokalorin päivässä se on enintään 22 grammaa.</p>
+            <figure class="kaavio">
+              <figcaption class="kaavio-otsikko">Tyydyttyneen rasvan osuus tuotteen rasvasta</figcaption>
+              <ul class="palkit">
+                <li class="palkki-rivi">
+                  <span class="palkki-nimi">Rypsiöljy</span>
+                  <meter class="mittari mittari-varoitus" min="0" max="100" low="20" high="35" optimum="0" value="7">7 %</meter>
+                  <span class="palkki-arvo" aria-hidden="true">7 %</span>
+                </li>
+                <li class="palkki-rivi">
+                  <span class="palkki-nimi">Pellavansiemen</span>
+                  <meter class="mittari mittari-varoitus" min="0" max="100" low="20" high="35" optimum="0" value="9">9 %</meter>
+                  <span class="palkki-arvo" aria-hidden="true">9 %</span>
+                </li>
+                <li class="palkki-rivi">
+                  <span class="palkki-nimi">Lohi</span>
+                  <meter class="mittari mittari-varoitus" min="0" max="100" low="20" high="35" optimum="0" value="14">14 %</meter>
+                  <span class="palkki-arvo" aria-hidden="true">14 %</span>
+                </li>
+                <li class="palkki-rivi">
+                  <span class="palkki-nimi">Maapähkinävoi</span>
+                  <meter class="mittari mittari-varoitus" min="0" max="100" low="20" high="35" optimum="0" value="14">14 %</meter>
+                  <span class="palkki-arvo" aria-hidden="true">14 %</span>
+                </li>
+                <li class="palkki-rivi">
+                  <span class="palkki-nimi">Broilerin rasva ≈</span>
+                  <meter class="mittari mittari-varoitus" min="0" max="100" low="20" high="35" optimum="0" value="30">30 %</meter>
+                  <span class="palkki-arvo" aria-hidden="true">30 %</span>
+                </li>
+                <li class="palkki-rivi">
+                  <span class="palkki-nimi">Naudan rasva ≈</span>
+                  <meter class="mittari mittari-varoitus" min="0" max="100" low="20" high="35" optimum="0" value="45">45 %</meter>
+                  <span class="palkki-arvo" aria-hidden="true">45 %</span>
+                </li>
+                <li class="palkki-rivi">
+                  <span class="palkki-nimi">Suklaavohveli</span>
+                  <meter class="mittari mittari-varoitus" min="0" max="100" low="20" high="35" optimum="0" value="56">56 %</meter>
+                  <span class="palkki-arvo" aria-hidden="true">56 %</span>
+                </li>
+                <li class="palkki-rivi">
+                  <span class="palkki-nimi">Voi ≈</span>
+                  <meter class="mittari mittari-varoitus" min="0" max="100" low="20" high="35" optimum="0" value="63">63 %</meter>
+                  <span class="palkki-arvo" aria-hidden="true">63 %</span>
+                </li>
+              </ul>
+              <p class="kaavio-huom">Sininen: alle 20 %, keltainen: 20–35 %, punainen: yli 35 %. Merkki ≈ tarkoittaa tyypillistä arvoa, muut luvut ovat tuote-etiketeistä.</p>
+            </figure>
+            <p>Hyviä rasvanlähteitä ovat rypsiöljy, pähkinät, siemenet ja kala. Kalaa suositellaan 2–3 kertaa viikossa ja pähkinöitä tai siemeniä noin 30 g päivässä. Öljykasvien siemeniä, kuten pellavaa, Ruokavirasto neuvoo syömään enintään kaksi ruokalusikallista päivässä, koska niihin kertyy kadmiumia.</p>
+          </section>
+
+          <section class="osio" id="hiilihydraatit">
+            <h2>Hiilihydraatit ja kuitu</h2>
+            <p>Kun proteiini ja rasva on laskettu, loput energiasta tulee hiilihydraateista. Ne ovat lihasten pääpolttoaine raskaassa treenissä, joten osa kannattaa syödä ennen salia.</p>
+            <p>Valitse täysjyvää, papuja, perunaa ja kasviksia. Niissä on kuitua, joka pitää vatsan toiminnassa ja lisää kylläisyyttä. Kasviksia, hedelmiä ja marjoja suositellaan 500–800 g päivässä.</p>
+            <aside class="huomio">
+              <p class="huomio-otsikko">Muista vesi</p>
+              <p class="huomio-teksti">Kun lisäät kuitua, juo myös enemmän. Pellava ja chia sitovat nestettä moninkertaisesti painoonsa nähden.</p>
+            </aside>
+          </section>
+
+          <section class="osio" id="sanasto">
+            <h2>Etiketin sanasto</h2>
+            <p>Pakkausmerkinnät ovat EU:ssa yhtenäiset, joten samat sanat toistuvat jokaisessa pakkauksessa.</p>
+            <dl class="sanasto">
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Ravintosisältö</dt>
+                <dd>Taulukko, jossa energia ja ravintoaineet ilmoitetaan 100 grammaa tai 100 millilitraa kohden. Monessa pakkauksessa on myös annoskohtainen sarake.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Energia</dt>
+                <dd>Ilmoitetaan kilojouleina (kJ) ja kilokaloreina (kcal). Yksi kilokalori on noin 4,2 kilojoulea.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Rasva, josta tyydyttynyttä</dt>
+                <dd>Tyydyttynyt rasva on osa kokonaisrasvaa. Mitä pienempi sen osuus on, sitä parempi on rasvan laatu.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Hiilihydraatit, josta sokereita</dt>
+                <dd>Sokereihin lasketaan myös luontaiset sokerit, kuten maidon laktoosi ja hedelmien sokerit.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Ravintokuitu</dt>
+                <dd>Ilmoitetaan erikseen, eikä sitä lasketa hiilihydraatteihin. Kuidussa on noin 2 kcal grammaa kohden.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Proteiini</dt>
+                <dd>Proteiinissa on 4 kcal grammaa kohden. Se pitää kylläisenä pidempään kuin muut ravintoaineet.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Suola</dt>
+                <dd>Ilmoitetaan suolana eikä natriumina. Aikuiselle suositellaan enintään 5 g suolaa päivässä.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Ainesosat</dt>
+                <dd>Luetellaan painon mukaan suurimmasta pienimpään. Allergeenit on korostettu, yleensä lihavoinnilla.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Valutettu paino</dt>
+                <dd>Säilykkeen kiinteän osan paino ilman nestettä. Laske annos tästä painosta, jos ravintoarvot on ilmoitettu valutetulle tuotteelle.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Parasta ennen</dt>
+                <dd>Laatu on taattu päiväykseen asti. Tuote on usein syömäkelpoinen pidempäänkin: katso, haista ja maista.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">Viimeinen käyttöpäivä</dt>
+                <dd>Helposti pilaantuvissa tuotteissa, kuten lihassa ja kalassa. Päiväyksen jälkeen tuotetta ei pidä enää syödä.</dd>
+              </div>
+              <div class="sanasto-kohta">
+                <dt class="sanasto-termi">E-koodit</dt>
+                <dd>EU:ssa hyväksyttyjä lisäaineita. Esimerkiksi E300 on C-vitamiinia, ja E250 on lihavalmisteissa käytettävää natriumnitriittiä.</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="osio" id="vaitteet">
+            <h2>Väitteet pakkauksissa</h2>
+            <p>Pakkauksen etupuolen ravitsemusväitteet ovat EU:ssa säänneltyjä. Ne kertovat, että tuote ylittää tai alittaa tietyn rajan, eivät sitä, että se olisi hyllyn paras.</p>
+            <div class="taulukko-kehys">
+              <table class="taulukko korttitaulukko">
+                <caption class="taulukko-otsikko">Ravitsemusväitteitä ja niiden ehtoja</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Väite</th>
+                    <th scope="col">Ehto</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th class="solu-koko" scope="row">Proteiinin lähde</th>
+                    <td class="solu-koko" data-otsikko="Ehto">Vähintään 12 % energiasta tulee proteiinista, eli noin 0,03 g proteiinia kilokaloria kohden.</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Runsasproteiininen</th>
+                    <td class="solu-koko" data-otsikko="Ehto">Vähintään 20 % energiasta tulee proteiinista, eli 0,05 g proteiinia kilokaloria kohden.</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Kuidun lähde</th>
+                    <td class="solu-koko" data-otsikko="Ehto">Vähintään 3 g kuitua 100 grammassa tai 1,5 g 100 kilokalorissa.</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Runsaskuituinen</th>
+                    <td class="solu-koko" data-otsikko="Ehto">Vähintään 6 g kuitua 100 grammassa tai 3 g 100 kilokalorissa.</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Vähärasvainen</th>
+                    <td class="solu-koko" data-otsikko="Ehto">Enintään 3 g rasvaa 100 grammassa, juomissa enintään 1,5 g 100 millilitrassa.</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Kevyt</th>
+                    <td class="solu-koko" data-otsikko="Ehto">Energiaa tai jotakin ravintoainetta vähintään 30 % vähemmän kuin vastaavassa tuotteessa.</td>
+                  </tr>
+                  <tr>
+                    <th class="solu-koko" scope="row">Ei lisättyä sokeria</th>
+                    <td class="solu-koko" data-otsikko="Ehto">Sokeria ei ole lisätty, mutta luontaisia sokereita voi olla.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <aside class="huomio">
+              <p class="huomio-otsikko">Huomaa</p>
+              <p class="huomio-teksti">Molemmat proteiiniväitteet jäävät selvästi alle 0,09 g/kcal:n. Runsasproteiininen tuote voi siis silti laimentaa päivän proteiinia. Sydänmerkki puolestaan kertoo, että tuote on tuoteryhmänsä parempia vaihtoehtoja, ei sitä, että se olisi paras.</p>
+            </aside>
+          </section>
+
+          <section class="osio" id="ukk">
+            <h2>Usein kysyttyä</h2>
+            <div class="ukk">
+              <details class="ukk-kohta">
+                <summary class="ukk-kysymys">Onko yli 200 g proteiinia päivässä haitallista?</summary>
+                <div class="ukk-vastaus">
+                  <p>Terveelle aikuiselle ei yleensä. Lihasten kannalta hyöty kuitenkin tasaantuu noin 1,6–2,2 grammaan painokiloa kohden, ja ylimääräinen proteiini käytetään energiaksi. Jos sinulla on munuaissairaus, keskustele proteiinin määrästä lääkärin kanssa.</p>
+                </div>
+              </details>
+              <details class="ukk-kohta">
+                <summary class="ukk-kysymys">Pitääkö kaikki todella punnita?</summary>
+                <div class="ukk-vastaus">
+                  <p>Ensimmäiset 2–3 viikkoa kyllä. Silmä oppii nopeasti, miltä 150 grammaa kanaa tai 50 grammaa kauraa näyttää. Rasvat kannattaa punnita aina: gramma öljyä on 9 kcal ja gramma maapähkinävoita 6 kcal.</p>
+                </div>
+              </details>
+              <details class="ukk-kohta">
+                <summary class="ukk-kysymys">Miksi vaaka näyttää joka aamu eri lukemaa?</summary>
+                <div class="ukk-vastaus">
+                  <p>Kehon nestemäärä vaihtelee. Suolainen ateria, hiilihydraatit, suolen sisältö ja kreatiini voivat muuttaa painoa yön aikana 0,5–1,5 kg. Punnitse joka aamu samalla tavalla ja vertaa viikkojen keskiarvoja.</p>
+                </div>
+              </details>
+              <details class="ukk-kohta">
+                <summary class="ukk-kysymys">Mitä teen ravintolaillan jälkeen?</summary>
+                <div class="ukk-vastaus">
+                  <p>Palaa tavalliseen syömiseen heti seuraavana päivänä. Älä paastoa: yksi runsas ilta on viikon keskiarvossa pieni, mutta nälkäkuuri johtaa helposti uuteen ylensyöntiin.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="alatunniste">
+    <div class="kehys alatunniste-sisus">
+      <div>
+        <p class="alatunniste-logo">Grammantarkka</p>
+        <p class="alatunniste-teksti">Opiskelijaprojekti etikettien lukemisesta, proteiinista ja järkevästä treenistä.</p>
+      </div>
+      <nav aria-label="Alatunnisteen valikko">
+        <ul class="alatunniste-lista">
+          <li><a class="alatunniste-linkki" href="index.html">Etusivu</a></li>
+          <li><a class="alatunniste-linkki" href="ravinto.html">Ravinto</a></li>
+          <li><a class="alatunniste-linkki" href="tuotteet.html">Tuotteet</a></li>
+          <li><a class="alatunniste-linkki" href="treeni.html">Treeni</a></li>
+          <li><a class="alatunniste-linkki" href="reseptit.html">Reseptit</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html">Tietoa</a></li>
+          <li><a class="alatunniste-linkki" href="tietoa.html#palaute">Anna palautetta</a></li>
+        </ul>
+      </nav>
+      <p class="alatunniste-teksti">Sivuston tiedot ovat yleisiä ohjeita terveille aikuisille. Ne eivät korvaa lääkärin, ravitsemusterapeutin tai valmentajan neuvoja.</p>
+    </div>
+    <div class="kehys alatunniste-pohja">
+      <p class="alatunniste-pieni">© 2026 Vitalii Palikhov, Laurea-ammattikorkeakoulu</p>
+      <a class="alatunniste-linkki" href="#alku">Takaisin ylös</a>
+    </div>
+  </footer>
+  <script src="js/valikko.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "recommendations": [
+    "HTMLHint.vscode-htmlhint",
+    "stylelint.vscode-stylelint"
+  ]
+}
