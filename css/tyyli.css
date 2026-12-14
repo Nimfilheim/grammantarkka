@@ -2027,7 +2027,7 @@ code {
   padding: 0.85rem 0.9rem 1rem;
 }
 
-.etiketti-nimi {
+.etiketti-tuote {
   font-family: Anton, "Arial Narrow", "Liberation Sans Narrow", Impact, sans-serif;
   font-size: 1.25rem;
   font-weight: 400;
@@ -2040,11 +2040,11 @@ code {
   line-height: 1;
 }
 
-.etikettikortti--yli .etiketti-tiheys {
+.etikettikortti-yli .etiketti-tiheys {
   color: var(--proteiini);
 }
 
-.etikettikortti--alle .etiketti-tiheys {
+.etikettikortti-alle .etiketti-tiheys {
   color: var(--varoitus);
 }
 
@@ -2058,7 +2058,7 @@ code {
   text-transform: uppercase;
 }
 
-.etikettikortti--yli .etiketti-merkki {
+.etikettikortti-yli .etiketti-merkki {
   background: var(--tarra);
   color: #000;
 }
